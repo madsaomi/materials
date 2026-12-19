@@ -6,4 +6,4 @@
 ## Урок 01
 
 - [Rust — Unit 1: Основы](unit-01/syntax.md)
-- [Rust — Unit 1: Задачи](unit-01/practice.md)
+- [RUST · Урок 01 — самостоятельная работа](unit-01/practice.md)

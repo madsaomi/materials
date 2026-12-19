@@ -6,6 +6,6 @@
 ## Справочник
 
 - [Планы ежедневного изучения языков](reference/daily-routine.md)
-- [Планы изучения языков](reference/index.md)
 - [Планы изучения — Микро-детали](reference/details.md)
+- [Планы изучения языков](reference/index.md)
 - [Современный стек изучения языков и SRS-инструментов (2024–2026)](reference/modern-tooling.md)

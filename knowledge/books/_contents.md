@@ -10,9 +10,9 @@
 
 ## Основы / Списки чтения
 
-- [Must-Read книги — 50 книг, которые стоит прочитать](foundation/read/must-read.md)
 - [Прочитанные книги — Полный каталог](foundation/read/index.md)
 - [Чтение книг — Микро-детали](foundation/read/details.md)
+- [Must-Read книги — 50 книг, которые стоит прочитать](foundation/read/must-read.md)
 
 ## Практика / Конспекты
 

@@ -6,5 +6,5 @@
 ## Справочник
 
 - [Планы ежедневного изучения языков](reference/daily-routine.md)
-- [Планы изучения языков](reference/index.md)
 - [Планы изучения — Микро-детали](reference/details.md)
+- [Планы изучения языков](reference/index.md)

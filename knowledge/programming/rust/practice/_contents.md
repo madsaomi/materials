@@ -15,4 +15,4 @@
 ## Урок 02
 
 - [Rust — Unit 2: Структуры и перечисления](unit-02/syntax.md)
-- [Rust — Unit 2: Задачи](unit-02/practice.md)
+- [RUST · Урок 02 — самостоятельная работа](unit-02/practice.md)

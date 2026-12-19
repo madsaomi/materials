@@ -6,4 +6,4 @@
 ## Урок 03
 
 - [Go — Unit 3: Горутины, каналы, веб](unit-03/syntax.md)
-- [Go — Unit 3: Проекты](unit-03/practice.md)
+- [GO · Урок 03 — самостоятельная работа](unit-03/practice.md)

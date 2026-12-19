@@ -3,10 +3,6 @@
 Выберите урок или материал. Внутри урока рекомендуемый порядок: обзор → диалог → грамматика → словарь → упражнения → чтение → проверка знаний.
 
 
-## Углубление / Урок 03
-
-- [Meditation — Unit 3: Продвинутая практика](advanced/unit-03/practice.md)
-
 ## Основы / Урок 01
 
 - [Meditation — Unit 1: Основы](foundation/unit-01/lesson.md)
@@ -16,7 +12,11 @@
 - [Meditation — Unit 2: Техники](practice/unit-02/technique.md)
 - [Meditation — Unit 2: Техники (урок)](practice/unit-02/lesson.md)
 
+## Углубление / Урок 03
+
+- [Meditation — Unit 3: Продвинутая практика](advanced/unit-03/practice.md)
+
 ## Справочник
 
-- [Медитация и техники осознанности — Полный конспект](reference/index.md)
 - [Медитация — Микро-детали](reference/details.md)
+- [Медитация и техники осознанности — Полный конспект](reference/index.md)

@@ -9,15 +9,15 @@
 
 ## Go
 
-- [Go (Golang) — Полный конспект](go/reference/index.md)
 - [Go — Микро-детали](go/reference/details.md)
 - [Go — Проекты](go/practice/projects/index.md)
+- [Go (Golang) — Полный конспект](go/reference/index.md)
 - [Go — Unit 1: Основы](go/foundation/unit-01/syntax.md)
-- [Go — Unit 1: Задачи](go/foundation/unit-01/practice.md)
+- [GO · Урок 01 — самостоятельная работа](go/foundation/unit-01/practice.md)
 - [Go — Unit 2: Методы, интерфейсы, работа с файлами](go/practice/unit-02/syntax.md)
-- [Go — Unit 2: Задачи и проекты](go/practice/unit-02/practice.md)
+- [GO · Урок 02 — самостоятельная работа](go/practice/unit-02/practice.md)
 - [Go — Unit 3: Горутины, каналы, веб](go/advanced/unit-03/syntax.md)
-- [Go — Unit 3: Проекты](go/advanced/unit-03/practice.md)
+- [GO · Урок 03 — самостоятельная работа](go/advanced/unit-03/practice.md)
 
 ## JavaScript
 
@@ -25,11 +25,11 @@
 - [JavaScript — Полный конспект](javascript/reference/index.md)
 - [JavaScript — Проекты](javascript/practice/projects/index.md)
 - [JavaScript — Unit 1: Основы](javascript/foundation/unit-01/syntax.md)
-- [JavaScript — Unit 1: Задачи](javascript/foundation/unit-01/practice.md)
+- [JAVASCRIPT · Урок 01 — самостоятельная работа](javascript/foundation/unit-01/practice.md)
 - [JavaScript — Unit 2: Массивы, объекты, DOM, async](javascript/practice/unit-02/syntax.md)
-- [JavaScript — Unit 2: Задачи и проекты](javascript/practice/unit-02/practice.md)
+- [JAVASCRIPT · Урок 02 — самостоятельная работа](javascript/practice/unit-02/practice.md)
 - [JavaScript — Unit 3: Продвинутые темы](javascript/advanced/unit-03/syntax.md)
-- [JavaScript — Unit 3: Проекты и упражнения](javascript/advanced/unit-03/practice.md)
+- [JAVASCRIPT · Урок 03 — самостоятельная работа](javascript/advanced/unit-03/practice.md)
 
 ## Паттерны
 
@@ -41,11 +41,11 @@
 - [Python — Полный конспект](python/reference/index.md)
 - [Python — Проекты](python/practice/projects/index.md)
 - [Python — Unit 1: Основы синтаксиса](python/foundation/unit-01/syntax.md)
-- [Python — Unit 1: Задачи](python/foundation/unit-01/practice.md)
+- [PYTHON · Урок 01 — самостоятельная работа](python/foundation/unit-01/practice.md)
 - [Python — Unit 2: Структуры данных](python/practice/unit-02/syntax.md)
-- [Python — Unit 2: Задачи](python/practice/unit-02/practice.md)
+- [PYTHON · Урок 02 — самостоятельная работа](python/practice/unit-02/practice.md)
 - [Python — Unit 3: ООП и продвинутые темы](python/advanced/unit-03/syntax.md)
-- [Python — Unit 3: Упражнения и проекты](python/advanced/unit-03/practice.md)
+- [PYTHON · Урок 03 — самостоятельная работа](python/advanced/unit-03/practice.md)
 
 ## Rust
 
@@ -58,11 +58,11 @@
 - [Rust — Разбор реальных мини-проектов с кодом](rust/practice/projects/mini-projects.md)
 - [Rust — Чек-листы проверки кода и самопроверки](rust/practice/projects/checklists.md)
 - [Rust — Unit 1: Основы](rust/foundation/unit-01/syntax.md)
-- [Rust — Unit 1: Задачи](rust/foundation/unit-01/practice.md)
+- [RUST · Урок 01 — самостоятельная работа](rust/foundation/unit-01/practice.md)
 - [Rust — Unit 2: Структуры и перечисления](rust/practice/unit-02/syntax.md)
-- [Rust — Unit 2: Задачи](rust/practice/unit-02/practice.md)
+- [RUST · Урок 02 — самостоятельная работа](rust/practice/unit-02/practice.md)
 - [Rust — Unit 3: Ошибки, трейты, конкурентность](rust/advanced/unit-03/syntax.md)
-- [Rust — Unit 3: Задачи](rust/advanced/unit-03/practice.md)
+- [RUST · Урок 03 — самостоятельная работа](rust/advanced/unit-03/practice.md)
 
 ## Примеры кода
 

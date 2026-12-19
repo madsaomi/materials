@@ -6,4 +6,4 @@
 ## Урок 03
 
 - [Python — Unit 3: ООП и продвинутые темы](unit-03/syntax.md)
-- [Python — Unit 3: Упражнения и проекты](unit-03/practice.md)
+- [PYTHON · Урок 03 — самостоятельная работа](unit-03/practice.md)

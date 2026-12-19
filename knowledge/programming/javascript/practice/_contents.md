@@ -10,4 +10,4 @@
 ## Урок 02
 
 - [JavaScript — Unit 2: Массивы, объекты, DOM, async](unit-02/syntax.md)
-- [JavaScript — Unit 2: Задачи и проекты](unit-02/practice.md)
+- [JAVASCRIPT · Урок 02 — самостоятельная работа](unit-02/practice.md)

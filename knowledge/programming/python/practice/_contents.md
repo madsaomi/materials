@@ -10,4 +10,4 @@
 ## Урок 02
 
 - [Python — Unit 2: Структуры данных](unit-02/syntax.md)
-- [Python — Unit 2: Задачи](unit-02/practice.md)
+- [PYTHON · Урок 02 — самостоятельная работа](unit-02/practice.md)

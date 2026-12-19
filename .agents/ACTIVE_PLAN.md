@@ -361,3 +361,11 @@ Session043 completed 2026-12-19: upgraded next 16.4.2 -> 16.5.3, removed unused 
 - [x] Update .agents tracking and commit locally (no push).
 
 Session044 completed 2026-12-19: removed 145 lines of verified dead legacy theme CSS from public/static/css/style.css (0 hits across app/components/lib/site.js), scoped tsconfig.json include to active app + 4 active TS maintenance scripts (preserving all historical scripts on disk), and added scripts/test-http.mjs wired to `pnpm test:http`. typecheck, contents:verify, verify (1348 docs, 1217 legacy targets), build (Next.js 16.5.3), and pnpm test:http (10/10 checks) PASS. Committed locally; no push, 0 knowledge/ edits.
+
+## Session 045 - Refresh generated contents pages (COMPLETE)
+- [x] Run `pnpm contents:refresh` dry run and inspect pending changes.
+- [x] Apply `pnpm contents:refresh --apply` (42 generated pages updated, 151 insertions / 151 deletions; all 38 `editorial: manual` pages preserved).
+- [x] Verify with `pnpm contents:verify` (`generatedPagesPendingRefresh: 0`) and `pnpm verify` (1348 docs, 1217 legacy targets).
+- [x] Update `.agents/STATE.json`, `ACTIVE_PLAN.md`, and `agent-session-log.md`.
+
+Session045 completed 2026-12-19: refreshed 42 generated `_contents.md` pages via `pnpm contents:refresh --apply` (151+/151- pure ordering refresh). Full verification PASS: `typecheck`, `contents:verify` (1348 docs, 131 contents, 38 manual preserved, 1515 generated links, 619 previous IDs preserved, 0 pending refresh), `verify` (1348 docs, 1217 legacy targets), `build` (Next.js 16.5.3 Turbopack), and `test:http` (10/10 HTTP checks). Committed and pushed to `origin/main`.

@@ -6,4 +6,4 @@
 ## Урок 01
 
 - [Go — Unit 1: Основы](unit-01/syntax.md)
-- [Go — Unit 1: Задачи](unit-01/practice.md)
+- [GO · Урок 01 — самостоятельная работа](unit-01/practice.md)

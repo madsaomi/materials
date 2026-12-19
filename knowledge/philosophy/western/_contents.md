@@ -3,6 +3,14 @@
 Выберите урок или материал. Внутри урока рекомендуемый порядок: обзор → диалог → грамматика → словарь → упражнения → чтение → проверка знаний.
 
 
+## Основы / Урок 01
+
+- [Western Philosophy — Unit 1: Античная философия](foundation/unit-01/lesson.md)
+
+## Практика / Урок 02
+
+- [Western Philosophy — Unit 2: Средневековье и Возрождение](practice/unit-02/lesson.md)
+
 ## Углубление / Урок 03
 
 - [Western Philosophy — Unit 3: Новая философия (XVII-XIX вв.)](advanced/unit-03/lesson.md)
@@ -11,14 +19,6 @@
 
 - [Аналитическая философия](advanced/units/05-analytic.md)
 - [Экзистенциализм](advanced/units/04-existentialism.md)
-
-## Основы / Урок 01
-
-- [Western Philosophy — Unit 1: Античная философия](foundation/unit-01/lesson.md)
-
-## Практика / Урок 02
-
-- [Western Philosophy — Unit 2: Средневековье и Возрождение](practice/unit-02/lesson.md)
 
 ## Справочник
 

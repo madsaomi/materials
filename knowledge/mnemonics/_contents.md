@@ -3,11 +3,6 @@
 Выберите урок или материал. Внутри урока рекомендуемый порядок: обзор → диалог → грамматика → словарь → упражнения → чтение → проверка знаний.
 
 
-## Углубление / Прикладные задачи
-
-- [Каталог Beyond 1000: Major 00–99 полный + бинарные числа](advanced/practical-domains/beyond-catalog.md)
-- [Словесная память: речи, тексты и экзамены дословно](advanced/practical-domains/verbatim-mastery.md)
-
 ## Основы / Техники памяти
 
 - [Каталог дворцов памяти (15 готовых маршрутов + техники постройки и управления)](foundation/core-techniques/palaces.md)
@@ -33,3 +28,8 @@
 
 - [Рабочая тетрадь по мнемонике](practice/practical-domains/practice-workbook.md)
 - [Универсальная лексика: мнемоника для любого языка](practice/practical-domains/universal-vocabulary.md)
+
+## Углубление / Прикладные задачи
+
+- [Каталог Beyond 1000: Major 00–99 полный + бинарные числа](advanced/practical-domains/beyond-catalog.md)
+- [Словесная память: речи, тексты и экзамены дословно](advanced/practical-domains/verbatim-mastery.md)

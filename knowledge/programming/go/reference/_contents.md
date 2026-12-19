@@ -5,5 +5,5 @@
 
 ## Материалы
 
-- [Go (Golang) — Полный конспект](index.md)
 - [Go — Микро-детали](details.md)
+- [Go (Golang) — Полный конспект](index.md)

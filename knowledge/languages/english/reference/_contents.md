@@ -11,10 +11,10 @@
 
 ## Словарь
 
+- [Английские идиомы и устойчивые выражения (Idioms & Expressions)](vocabulary/idioms.md)
+- [English — Частотный словарь 501–1000 (B1-B2)](vocabulary/top-1000.md)
 - [English Vocabulary 101-200 (Numbers & Family)](vocabulary/101-200.md)
 - [English Vocabulary 201-300 (Food & Weather)](vocabulary/201-300.md)
 - [English Vocabulary 301-400 (City & Transport)](vocabulary/301-400.md)
 - [English Vocabulary 401-500 (Sport & Work)](vocabulary/401-500.md)
 - [English Vocabulary Index (A1-B1)](vocabulary/index.md)
-- [English — Частотный словарь 501–1000 (B1-B2)](vocabulary/top-1000.md)
-- [Английские идиомы и устойчивые выражения (Idioms & Expressions)](vocabulary/idioms.md)

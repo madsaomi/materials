@@ -9,8 +9,8 @@
 
 ## Медитация
 
-- [Медитация и техники осознанности — Полный конспект](meditation/reference/index.md)
 - [Медитация — Микро-детали](meditation/reference/details.md)
+- [Медитация и техники осознанности — Полный конспект](meditation/reference/index.md)
 - [Meditation — Unit 1: Основы](meditation/foundation/unit-01/lesson.md)
 - [Meditation — Unit 2: Техники](meditation/practice/unit-02/technique.md)
 - [Meditation — Unit 2: Техники (урок)](meditation/practice/unit-02/lesson.md)

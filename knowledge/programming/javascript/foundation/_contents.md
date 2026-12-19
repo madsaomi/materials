@@ -6,4 +6,4 @@
 ## Урок 01
 
 - [JavaScript — Unit 1: Основы](unit-01/syntax.md)
-- [JavaScript — Unit 1: Задачи](unit-01/practice.md)
+- [JAVASCRIPT · Урок 01 — самостоятельная работа](unit-01/practice.md)

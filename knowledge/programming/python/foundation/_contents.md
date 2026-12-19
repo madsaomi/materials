@@ -6,4 +6,4 @@
 ## Урок 01
 
 - [Python — Unit 1: Основы синтаксиса](unit-01/syntax.md)
-- [Python — Unit 1: Задачи](unit-01/practice.md)
+- [PYTHON · Урок 01 — самостоятельная работа](unit-01/practice.md)

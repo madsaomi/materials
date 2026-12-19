@@ -6,4 +6,4 @@
 ## Урок 03
 
 - [Rust — Unit 3: Ошибки, трейты, конкурентность](unit-03/syntax.md)
-- [Rust — Unit 3: Задачи](unit-03/practice.md)
+- [RUST · Урок 03 — самостоятельная работа](unit-03/practice.md)

@@ -3,12 +3,14 @@
 Выберите урок или материал. Внутри урока рекомендуемый порядок: обзор → диалог → грамматика → словарь → упражнения → чтение → проверка знаний.
 
 
+## Справочник
+
+- [🔊 Аудио-произношение: Интеграция Forvo и ресурсов](reference/audio-pronunciation-guide.md)
+
 ## Китайский
 
+- [🇨🇳 Survival Chinese — Гайд выживания в Китае](chinese/reference/survival-kit.md)
 - [Китайские идиомы и чэнъюй (成语及俗语)](chinese/reference/vocabulary/idioms.md)
-- [Китайский язык — Полный конспект](chinese/reference/core/index.md)
-- [Китайский язык — Учебник (Расширенный курс)](chinese/reference/core/textbook.md)
-- [Китайский язык: Топ-1000 слов](chinese/reference/vocabulary/top-1000.md)
 - [Китайский — Микро-детали](chinese/reference/core/details.md)
 - [Китайский — Продвинутый словарь (301-400)](chinese/reference/vocabulary/301-400.md)
 - [Китайский — словарь 101-200](chinese/reference/vocabulary/101-200.md)
@@ -17,9 +19,11 @@
 - [Китайский — Частотный словарь (топ 500)](chinese/reference/vocabulary/index.md)
 - [Китайский — Частотный словарь 1001–1500 (Расширенный)](chinese/reference/vocabulary/1001-1500.md)
 - [Китайский — Частотный словарь 1501–2000 (Расширенный+)](chinese/reference/vocabulary/1501-2000.md)
+- [Китайский язык — Полный конспект](chinese/reference/core/index.md)
+- [Китайский язык — Учебник (Расширенный курс)](chinese/reference/core/textbook.md)
+- [Китайский язык: Топ-1000 слов](chinese/reference/vocabulary/top-1000.md)
 - [Реформа HSK 3.0: Полное руководство по новым стандартам (2024–2026)](chinese/reference/hsk3-standard.md)
 - [Современный китайский сетевой сленг и неологизмы (2024–2026)](chinese/reference/vocabulary/modern-slang.md)
-- [🇨🇳 Survival Chinese — Гайд выживания в Китае](chinese/reference/survival-kit.md)
 - [Обзор урока](chinese/a1/unit-01/overview.md)
 - [Диалог](chinese/a1/unit-01/dialogue.md)
 - [Грамматика](chinese/a1/unit-01/grammar/core.md)
@@ -148,20 +152,20 @@
 
 ## Английский
 
+- [🇬🇧 Survival English — Гайд выживания в англоязычных странах](english/reference/survival-kit.md)
+- [Английские идиомы и устойчивые выражения (Idioms & Expressions)](english/reference/vocabulary/idioms.md)
+- [Английский язык — Микро-детали](english/reference/core/details.md)
+- [Английский язык — Учебник (English Course)](english/reference/core/index.md)
+- [Английский язык — Учебник (English Textbook)](english/reference/core/textbook.md)
+- [English — Частотный словарь 1001–1500 (B2)](english/b2/vocabulary/1001-1500.md)
+- [English — Частотный словарь 1501–2000 (C1)](english/c1/vocabulary/1501-2000.md)
+- [English — Частотный словарь 501–1000 (B1-B2)](english/reference/vocabulary/top-1000.md)
 - [English Vocabulary 101-200 (Numbers & Family)](english/reference/vocabulary/101-200.md)
 - [English Vocabulary 201-300 (Food & Weather)](english/reference/vocabulary/201-300.md)
 - [English Vocabulary 301-400 (City & Transport)](english/reference/vocabulary/301-400.md)
 - [English Vocabulary 401-500 (Sport & Work)](english/reference/vocabulary/401-500.md)
 - [English Vocabulary Index (A1-B1)](english/reference/vocabulary/index.md)
-- [English — Частотный словарь 1001–1500 (B2)](english/b2/vocabulary/1001-1500.md)
-- [English — Частотный словарь 1501–2000 (C1)](english/c1/vocabulary/1501-2000.md)
-- [English — Частотный словарь 501–1000 (B1-B2)](english/reference/vocabulary/top-1000.md)
 - [Modern English Buzzwords, Tech & AI Slang (2024–2026)](english/reference/vocabulary/modern-slang.md)
-- [Английские идиомы и устойчивые выражения (Idioms & Expressions)](english/reference/vocabulary/idioms.md)
-- [Английский язык — Микро-детали](english/reference/core/details.md)
-- [Английский язык — Учебник (English Course)](english/reference/core/index.md)
-- [Английский язык — Учебник (English Textbook)](english/reference/core/textbook.md)
-- [🇬🇧 Survival English — Гайд выживания в англоязычных странах](english/reference/survival-kit.md)
 - [Обзор урока](english/a1/unit-01/overview.md)
 - [Диалог](english/a1/unit-01/dialogue.md)
 - [Грамматика](english/a1/unit-01/grammar/core.md)
@@ -285,10 +289,10 @@
 
 ## Японский
 
+- [🇯🇵 Survival Japanese — Гайд выживания в Японии](japanese/reference/survival-kit.md)
 - [Современный японский сленг и цифровая культура (2024–2026)](japanese/reference/vocabulary/modern-slang.md)
 - [Экзамен JLPT (Japanese-Language Proficiency Test / 日本語能力試験)](japanese/reference/jlpt-overview.md)
 - [Японские идиомы, каньёку и пословицы (慣用句およびことわざ)](japanese/reference/vocabulary/idioms.md)
-- [Японский язык — Оглавление](japanese/reference/core/index.md)
 - [Японский — Микро-детали](japanese/reference/core/details.md)
 - [Японский — словарь 101-200](japanese/reference/vocabulary/101-200.md)
 - [Японский — словарь 201-300](japanese/reference/vocabulary/201-300.md)
@@ -298,8 +302,8 @@
 - [Японский — Частотный словарь 1001–1500 (N3-N2)](japanese/reference/vocabulary/1001-1500.md)
 - [Японский — Частотный словарь 1501–2000 (N1)](japanese/reference/vocabulary/1501-2000.md)
 - [Японский — Частотный словарь 501–1000](japanese/reference/vocabulary/top-1000.md)
+- [Японский язык — Оглавление](japanese/reference/core/index.md)
 - [日本語を学ぼう — Учебник японского языка](japanese/reference/core/textbook.md)
-- [🇯🇵 Survival Japanese — Гайд выживания в Японии](japanese/reference/survival-kit.md)
 - [Обзор урока](japanese/a1/unit-01/overview.md)
 - [Диалог](japanese/a1/unit-01/dialogue.md)
 - [Грамматика](japanese/a1/unit-01/grammar/core.md)
@@ -423,8 +427,8 @@
 
 ## Корейский
 
+- [🇰🇷 Survival Korean — Гайд выживания в Корее](korean/reference/survival-kit.md)
 - [Корейские идиомы и устойчивые выражения (관용구 및 속담)](korean/reference/vocabulary/idioms.md)
-- [Корейский язык — Полный конспект](korean/reference/core/index.md)
 - [Корейский — Микро-детали](korean/reference/core/details.md)
 - [Корейский — Продвинутый словарь (301-400)](korean/reference/vocabulary/301-400.md)
 - [Корейский — словарь 101-200](korean/reference/vocabulary/101-200.md)
@@ -434,10 +438,10 @@
 - [Корейский — Частотный словарь 1001–1500 (Расширенный)](korean/reference/vocabulary/1001-1500.md)
 - [Корейский — Частотный словарь 1501–2000 (Расширенный+)](korean/reference/vocabulary/1501-2000.md)
 - [Корейский — Частотный словарь 501–1000](korean/reference/vocabulary/top-1000.md)
+- [Корейский язык — Полный конспект](korean/reference/core/index.md)
 - [Современный корейский сленг и неологизмы (신조어 2024–2026)](korean/reference/vocabulary/modern-slang.md)
 - [Формат экзаменов TOPIK IBT и TOPIK Speaking (2024–2026)](korean/reference/topik-ibt-speaking.md)
 - [한국어 — Корейский язык — Учебник](korean/reference/core/textbook.md)
-- [🇰🇷 Survival Korean — Гайд выживания в Корее](korean/reference/survival-kit.md)
 - [Обзор урока](korean/a1/unit-01/overview.md)
 - [Диалог](korean/a1/unit-01/dialogue.md)
 - [Грамматика](korean/a1/unit-01/grammar/core.md)
@@ -559,13 +563,9 @@
 - [Чтение](korean/b1/unit-15/reading.md)
 - [Проверка знаний](korean/b1/unit-15/test.md)
 
-## Справочник
-
-- [🔊 Аудио-произношение: Интеграция Forvo и ресурсов](reference/audio-pronunciation-guide.md)
-
 ## Планы обучения
 
 - [Планы ежедневного изучения языков](study-plans/reference/daily-routine.md)
-- [Планы изучения языков](study-plans/reference/index.md)
 - [Планы изучения — Микро-детали](study-plans/reference/details.md)
+- [Планы изучения языков](study-plans/reference/index.md)
 - [Современный стек изучения языков и SRS-инструментов (2024–2026)](study-plans/reference/modern-tooling.md)

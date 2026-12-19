@@ -3,19 +3,6 @@
 Выберите урок или материал. Внутри урока рекомендуемый порядок: обзор → диалог → грамматика → словарь → упражнения → чтение → проверка знаний.
 
 
-## Углубление / Медитация
-
-- [Meditation — Unit 3: Продвинутая практика](advanced/meditation/unit-03/practice.md)
-
-## Углубление / Прикладные задачи
-
-- [Каталог Beyond 1000: Major 00–99 полный + бинарные числа](advanced/practical-domains/beyond-catalog.md)
-- [Словесная память: речи, тексты и экзамены дословно](advanced/practical-domains/verbatim-mastery.md)
-
-## Углубление / Психология
-
-- [Unit 3 — Ментальное здоровье и практика](advanced/psychology/unit-03/lesson.md)
-
 ## Основы / Техники памяти
 
 - [Каталог дворцов памяти (15 готовых маршрутов + техники постройки и управления)](foundation/core-techniques/palaces.md)
@@ -59,10 +46,23 @@
 
 - [Unit 2 — Личность и эмоции](practice/psychology/unit-02/lesson.md)
 
+## Углубление / Медитация
+
+- [Meditation — Unit 3: Продвинутая практика](advanced/meditation/unit-03/practice.md)
+
+## Углубление / Прикладные задачи
+
+- [Каталог Beyond 1000: Major 00–99 полный + бинарные числа](advanced/practical-domains/beyond-catalog.md)
+- [Словесная память: речи, тексты и экзамены дословно](advanced/practical-domains/verbatim-mastery.md)
+
+## Углубление / Психология
+
+- [Unit 3 — Ментальное здоровье и практика](advanced/psychology/unit-03/lesson.md)
+
 ## Справочник / Медитация
 
-- [Медитация и техники осознанности — Полный конспект](reference/meditation/index.md)
 - [Медитация — Микро-детали](reference/meditation/details.md)
+- [Медитация и техники осознанности — Полный конспект](reference/meditation/index.md)
 
 ## Справочник / Психология
 

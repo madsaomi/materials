@@ -6,4 +6,4 @@
 ## Урок 03
 
 - [JavaScript — Unit 3: Продвинутые темы](unit-03/syntax.md)
-- [JavaScript — Unit 3: Проекты и упражнения](unit-03/practice.md)
+- [JAVASCRIPT · Урок 03 — самостоятельная работа](unit-03/practice.md)

@@ -3,16 +3,16 @@
 Выберите урок или материал. Внутри урока рекомендуемый порядок: обзор → диалог → грамматика → словарь → упражнения → чтение → проверка знаний.
 
 
-## Общие основы
-
-- [Японский язык — Оглавление](core/index.md)
-- [Японский — Микро-детали](core/details.md)
-- [日本語を学ぼう — Учебник японского языка](core/textbook.md)
-
 ## Материалы
 
-- [Экзамен JLPT (Japanese-Language Proficiency Test / 日本語能力試験)](jlpt-overview.md)
 - [🇯🇵 Survival Japanese — Гайд выживания в Японии](survival-kit.md)
+- [Экзамен JLPT (Japanese-Language Proficiency Test / 日本語能力試験)](jlpt-overview.md)
+
+## Общие основы
+
+- [Японский — Микро-детали](core/details.md)
+- [Японский язык — Оглавление](core/index.md)
+- [日本語を学ぼう — Учебник японского языка](core/textbook.md)
 
 ## Словарь
 
