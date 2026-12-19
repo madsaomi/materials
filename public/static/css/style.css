@@ -149,6 +149,7 @@ body.zen-mode .document { background: transparent; border: 0; box-shadow: none; 
 .search-dialog-header { display: flex; align-items: center; gap: 13px; padding: 15px 20px; border-bottom: 1px solid var(--line); }
 .search-dialog input { flex: 1; min-width: 0; width: 100%; background: none; border: 0; outline: none; font-size: 14px; padding: 7px 0; }
 .search-dialog input::placeholder { color: var(--muted); }
+.search-dialog input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; display: none; }
 .search-domains { display: flex; flex-wrap: wrap; gap: 6px; padding: 15px 20px 6px; }
 .search-domains button { padding: 5px 12px; font-size: 11px; color: var(--muted); border-radius: 20px; }
 .search-domains button.selected { background: var(--selection); color: var(--accent); }
@@ -289,8 +290,8 @@ body.zen-mode .document { background: transparent; border: 0; box-shadow: none; 
 .contents-header { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding-bottom: 18px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
 .contents-header h2 { font-size: 22px; margin: 0 0 5px; }.contents-header small { color: var(--muted); font-size: 11px; }
 .contents-dialog .toc-link { font-size: 13px; padding: 10px 12px; }.contents-dialog .toc-link.level-3 { padding-left: 26px; font-size: 12px; }
-.prose .highlight { background: transparent; }
-.prose pre, .prose .highlight pre { color: #f8f8f2; background: #242923; border: 1px solid var(--line); box-shadow: none; padding: 40px 20px 20px; font-size: 13px; line-height: 1.75; }
+.prose .highlight { background: transparent; border-radius: 12px; }
+.prose pre, .prose .highlight pre { color: #f8f8f2; background: #242923; border: 0; box-shadow: none; padding: 34px 20px 18px; font-size: 13px; line-height: 1.7; border-radius: 12px; }
 .prose .copy-code { color: #d5decf; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .18); border-radius: 8px; }
 @media(max-width:720px) { .reading-shell .workspace { padding: 8px 10px 20px; }.reading-shell .topbar { gap: 8px; top: 6px; margin-bottom: 8px; }.reading-shell .topbar-left > a { display: none; }.reading-shell .document { padding: 22px 18px; border-radius: 24px; }.reading-shell .doc-emblem { width: 44px; height: 54px; }.prose pre,.prose .highlight pre { padding: 40px 16px 18px; font-size: 12px; }.contents-dialog { padding: 18px; } }
 @media(prefers-reduced-motion:reduce) { .reading-shell .sidebar { transition: none; } }
