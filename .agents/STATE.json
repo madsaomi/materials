@@ -1,7 +1,7 @@
 {
   "project": "materials",
   "version": "6.13.0",
-  "last_updated": "2026-10-26",
+  "last_updated": "2026-12-19",
   "stack": "TypeScript + Next.js 16 App Router + React 19 + Markdown-it; local CSS/JavaScript, Node.js runtime",
   "knowledge": {
     "files": 1348,
@@ -418,5 +418,54 @@
     "remoteVerifiedCommit": "a00b6305980a039393c89bba76290e544b1c342b",
     "historyPrefixPreserved": true,
     "auditedSourcePreserved": true
+  },
+  "session042": {
+    "date": "2026-12-19",
+    "status": "complete",
+    "report": "reports/session042/README.md",
+    "gitRepaired": true,
+    "headCommit": "27875600c6876334180dccf9b2be79a391d8183b",
+    "trackedRootLogsLeftUntouched": [
+      "apply034b.txt",
+      "check034.txt",
+      "out034.txt"
+    ],
+    "checks": {
+      "pnpmVersion": "11.25.0",
+      "frozenInstall": "PASS (74 packages)",
+      "typecheck": "PASS",
+      "contentsVerify": "PASS (1348 docs, 131 contents, 38 manual, 1515 links, 619 prior IDs, 42 pending refresh, 0 writes)",
+      "verify": "PASS (1348 docs, 1217 legacy targets)",
+      "build": "PASS on retry (Next.js 16.4.2 Turbopack; first attempt stopped on Next.js security advisory)"
+    },
+    "audits": {
+      "ponytailAudit": "reports/session042/ponytail-audit.md (13 ranked findings: 4 Must fix, 7 Should fix, 2 Nice to have)",
+      "graphifyAst": "reports/session042/graph-summary.md (82 code files, 601 nodes, 1115 edges, 30 communities, 0 import cycles; graphify-out/ gitignored)",
+      "unslopAudit": "reports/session042/unslop-audit.md (Light slop, 11 signs, 5-line direction; audit only, 0 style edits)"
+    },
+    "knowledgeEdits": 0,
+    "appCodeEdits": 0,
+    "commitCreated": false,
+    "pushed": false
+  },
+  "session043": {
+    "date": "2026-12-19",
+    "status": "complete",
+    "changes": [
+      "Upgraded next 16.4.2 -> 16.5.3; removed unused prettier",
+      "Removed 3 tracked Session 034 root error logs (apply034b.txt, check034.txt, out034.txt)",
+      "Hardened lib/knowledge.ts: HTML sanitization, prod cache TTL, single cheerio pass, O(1) legacy/slug/tree caches, hljs catch fallback, Set in related()",
+      "Hardened public/static/js/site.js with null guards and removed dead collection-tabs code",
+      "Cleaned dead Pygments CSS, liquid-surface, uppercase tracked labels, decorative status-dot, and purple remnants in style.css and shell.tsx"
+    ],
+    "checks": {
+      "typecheck": "PASS",
+      "contentsVerify": "PASS (1348 docs, 131 contents, 38 manual, 1515 links, 619 prior IDs, 0 writes)",
+      "verify": "PASS (1348 docs, 1217 legacy targets, HTML sanitization fixture)",
+      "build": "PASS (Next.js 16.5.3 Turbopack)",
+      "httpSmoke": "PASS (9/9 checks on PORT 5055: /healthz, /, /api/search.json, /api/search, 400 invalid domain, /doc/, /api/preview/, 404, 308 legacy redirect with query)"
+    },
+    "knowledgeEdits": 0,
+    "pushed": false
   }
 }

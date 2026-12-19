@@ -75,7 +75,7 @@ for (const language of ["python", "javascript", "go", "rust"]) {
   }
 }
 const fixture = renderMarkdown(
-  "# Title\n\n```python\n# comment\n```\n\n## Same\n\n## Same\n\n[link](../other.md#same)",
+  "# Title\n\n```python\n# comment\n```\n\n## Same\n\n## Same\n\n[link](../other.md#same)\n\n[js](javascript/syntax.md)\n\n<details><summary>Hint</summary><p>Answer</p></details>\n\n<script>alert(1)</script><img src=x onerror=alert(1)><a href=\"javascript:alert(1)\">bad</a>",
   "folder/note",
 );
 assert.deepEqual(
@@ -83,6 +83,11 @@ assert.deepEqual(
   ["same", "same-1"],
 );
 assert(fixture.html.includes("/doc/other#same"));
+assert(fixture.html.includes("/doc/folder/javascript/syntax"));
+assert(fixture.html.includes("<details><summary>Hint</summary>"));
+assert(!fixture.html.includes("<script>"));
+assert(!/onerror=/i.test(fixture.html));
+assert(!/javascript:/i.test(fixture.html));
 assert(search("grammar", "all").total > 0);
 assert.equal(search("xyznonexistent928731", "all").total, 0);
 fs.writeFileSync(

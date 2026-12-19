@@ -14,26 +14,29 @@
   const overlay = document.querySelector('.sidebar-overlay');
   const menu = document.querySelector('#menu-toggle');
   const drawerMode = () => document.body.classList.contains('reading-shell') || matchMedia('(max-width: 720px)').matches;
-  sidebar.inert = drawerMode();
   function setMenu(open) {
+    if (!sidebar || !overlay || !menu) return;
     sidebar.inert = !open && drawerMode();
     sidebar.classList.toggle('open', open);
     overlay.hidden = !open;
     menu.setAttribute('aria-expanded', String(open));
     document.body.style.overflow = open ? 'hidden' : '';
-    if (open) sidebar.querySelector('a').focus();
+    if (open) sidebar.querySelector('a')?.focus();
   }
-  document.querySelector('#sidebar-close')?.addEventListener('click', () => { setMenu(false); menu.focus(); });
-  menu.addEventListener('click', () => setMenu(!sidebar.classList.contains('open')));
-  overlay.addEventListener('click', () => { setMenu(false); menu.focus(); });
-  sidebar.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
-  matchMedia('(min-width: 721px)').addEventListener('change', () => { setMenu(false); });
+  if (sidebar && overlay && menu) {
+    sidebar.inert = drawerMode();
+    document.querySelector('#sidebar-close')?.addEventListener('click', () => { setMenu(false); menu.focus(); });
+    menu.addEventListener('click', () => setMenu(!sidebar.classList.contains('open')));
+    overlay.addEventListener('click', () => { setMenu(false); menu.focus(); });
+    sidebar.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+    matchMedia('(min-width: 721px)').addEventListener('change', () => { setMenu(false); });
+  }
 
   const contents = document.querySelector('#contents-dialog');
   if (contents) {
     document.querySelector('.mobile-toc')?.setAttribute('hidden', '');
-    document.querySelector('#contents-toggle').addEventListener('click', () => { setMenu(false); contents.showModal(); });
-    document.querySelector('#contents-close').addEventListener('click', () => contents.close());
+    document.querySelector('#contents-toggle')?.addEventListener('click', () => { setMenu(false); contents.showModal(); });
+    document.querySelector('#contents-close')?.addEventListener('click', () => contents.close());
     contents.addEventListener('click', event => {
       const link = event.target.closest('a[data-target]');
       if (link) {
@@ -53,6 +56,7 @@
   const toast = document.querySelector('#toast');
   let toastTimer;
   function notify(message) {
+    if (!toast) return;
     toast.textContent = message; toast.hidden = false;
     clearTimeout(toastTimer); toastTimer = setTimeout(() => { toast.hidden = true; }, 2600);
   }
@@ -119,33 +123,36 @@
     }
   }
   function openSearch() {
+    if (!dialog || !input || !results || !status) return;
     if (contents?.open) contents.close();
-    if (sidebar.classList.contains('open')) setMenu(false);
+    if (sidebar?.classList.contains('open')) setMenu(false);
     if (!dialog.open) dialog.showModal();
     input.focus(); renderResults();
   }
-  dialog.addEventListener('close', () => { clearTimeout(searchTimer); searchController?.abort(); searchVersion++; });
-  document.querySelectorAll('[data-search]').forEach(button => button.addEventListener('click', openSearch));
-  document.querySelector('#search-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', event => {
-    const rect = dialog.getBoundingClientRect();
-    if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
-  });
-  input.addEventListener('input', () => { clearTimeout(searchTimer); searchController?.abort(); searchVersion++; results.replaceChildren(); status.textContent = 'Поиск…'; searchTimer = setTimeout(renderResults, 180); });
-  document.querySelectorAll('[data-domain]').forEach(button => button.addEventListener('click', () => {
-    domain = button.dataset.domain;
-    document.querySelectorAll('[data-domain]').forEach(item => {
-      item.classList.toggle('selected', item === button); item.setAttribute('aria-pressed', String(item === button));
+  if (dialog && input && results && status) {
+    dialog.addEventListener('close', () => { clearTimeout(searchTimer); searchController?.abort(); searchVersion++; });
+    document.querySelectorAll('[data-search]').forEach(button => button.addEventListener('click', openSearch));
+    document.querySelector('#search-close')?.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      const rect = dialog.getBoundingClientRect();
+      if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
     });
-    renderResults(); input.focus();
-  }));
-  input.addEventListener('keydown', event => {
-    const links = results.querySelectorAll('a');
-    if (!links.length) return;
-    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-      event.preventDefault(); active = (active + (event.key === 'ArrowDown' ? 1 : -1) + links.length) % links.length; markActive(true);
-    } else if (event.key === 'Enter') { event.preventDefault(); links[active].click(); }
-  });
+    input.addEventListener('input', () => { clearTimeout(searchTimer); searchController?.abort(); searchVersion++; results.replaceChildren(); status.textContent = 'Поиск…'; searchTimer = setTimeout(renderResults, 180); });
+    document.querySelectorAll('[data-domain]').forEach(button => button.addEventListener('click', () => {
+      domain = button.dataset.domain;
+      document.querySelectorAll('[data-domain]').forEach(item => {
+        item.classList.toggle('selected', item === button); item.setAttribute('aria-pressed', String(item === button));
+      });
+      renderResults(); input.focus();
+    }));
+    input.addEventListener('keydown', event => {
+      const links = results.querySelectorAll('a');
+      if (!links.length) return;
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        event.preventDefault(); active = (active + (event.key === 'ArrowDown' ? 1 : -1) + links.length) % links.length; markActive(true);
+      } else if (event.key === 'Enter') { event.preventDefault(); links[active].click(); }
+    });
+  }
   document.querySelector('#random-note')?.addEventListener('click', async event => {
     const button = event.currentTarget; button.disabled = true;
     try {
@@ -176,35 +183,31 @@
   }
   addEventListener('storage', event => { if (event.key === 'catalogView') setCatalogView(event.newValue); });
 
-  const tabs = document.querySelector('.collection-tabs');
-  const selectedTab = tabs?.querySelector('[aria-current="page"]');
-  if (tabs && selectedTab) tabs.scrollLeft = Math.max(0, selectedTab.offsetLeft - tabs.offsetLeft - 20);
-
   const zenToggle = document.querySelector('#zen-toggle');
   const zenExit = document.querySelector('#zen-exit');
   function setZen(enabled) {
-    if (!zenToggle) return;
+    if (!zenToggle || !zenExit) return;
     document.body.classList.toggle('zen-mode', enabled); zenExit.hidden = !enabled;
     zenToggle.setAttribute('aria-pressed', String(enabled));
     if (enabled) zenExit.focus(); else zenToggle.focus();
   }
   zenToggle?.addEventListener('click', () => setZen(!document.body.classList.contains('zen-mode')));
-  zenExit.addEventListener('click', () => setZen(false));
+  zenExit?.addEventListener('click', () => setZen(false));
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && dialog.open) {
+    if (event.key === 'Escape' && dialog?.open) {
       event.preventDefault(); dialog.close(); return;
     }
-    const typing = event.target.matches('input, textarea, select, [contenteditable="true"]');
+    const typing = event.target?.matches?.('input, textarea, select, [contenteditable="true"]');
     if ((event.key.toLowerCase() === 'k' && (event.ctrlKey || event.metaKey)) || (event.key === '/' && !typing)) { event.preventDefault(); openSearch(); }
-    if (event.key === 'Escape' && !dialog.open) {
-      if (sidebar.classList.contains('open')) { setMenu(false); menu.focus(); }
+    if (event.key === 'Escape' && !dialog?.open) {
+      if (sidebar?.classList.contains('open')) { setMenu(false); menu?.focus(); }
       if (document.body.classList.contains('zen-mode')) setZen(false);
     }
-    if (event.key === 'Tab' && sidebar.classList.contains('open') && !dialog.open) {
+    if (event.key === 'Tab' && sidebar?.classList.contains('open') && !dialog?.open) {
       const focusable = [...sidebar.querySelectorAll('a, button')];
       const first = focusable[0], last = focusable[focusable.length - 1];
-      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
-      if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+      if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
     }
   });
   const fontButton = document.querySelector('#font-toggle');
@@ -242,7 +245,7 @@
     const preview = document.createElement('aside'); preview.id = 'note-preview'; preview.className = 'note-preview glass';
     preview.hidden = true; preview.setAttribute('aria-label', 'Предпросмотр заметки');
     const top = document.createElement('div'); top.className = 'preview-top';
-    const label = document.createElement('small'); label.textContent = 'ПРЕДПРОСМОТР';
+    const label = document.createElement('small'); label.textContent = 'Предпросмотр';
     const close = document.createElement('button'); close.type = 'button'; close.className = 'icon-button'; close.textContent = '×'; close.setAttribute('aria-label', 'Закрыть предпросмотр');
     top.append(label, close);
     const title = document.createElement('h3'), excerpt = document.createElement('p'), meta = document.createElement('small'), open = document.createElement('a');

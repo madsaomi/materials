@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { getDocs } from "../lib/knowledge";
-import { treeFor, folderUrl } from "../lib/catalog";
+import { getTree } from "../lib/knowledge";
+import { folderUrl } from "../lib/catalog";
 export function Icon({
   name = "menu",
   size = 20,
@@ -59,7 +59,7 @@ export function Shell({
   location?: string;
   hasToc?: boolean;
 }) {
-  const tree = treeFor(getDocs());
+  const tree = getTree();
   return (
     <>
       <a href="#main" className="skip-link">
@@ -68,7 +68,7 @@ export function Shell({
       <div id="reading-progress" aria-hidden="true" />
       <button className="sidebar-overlay" aria-label="Закрыть разделы" hidden />
       <aside
-        className="sidebar glass liquid-surface"
+        className="sidebar glass"
         id="sidebar"
         aria-label="Разделы библиотеки"
       >
@@ -94,7 +94,7 @@ export function Shell({
           <a className="nav-item" href="/">
             Библиотека
           </a>
-          <p className="nav-caption">КОЛЛЕКЦИИ</p>
+          <p className="nav-caption">Коллекции</p>
           {tree.get("")!.children.map((p) => {
             const node = tree.get(p)!;
             return (
@@ -109,9 +109,7 @@ export function Shell({
           })}
         </nav>
         <div className="sidebar-bottom">
-          <span>
-            <i className="status-dot" /> Место для ваших мыслей
-          </span>
+          <span>Место для ваших мыслей</span>
           <button
             className="icon-button"
             data-theme

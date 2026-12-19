@@ -5,8 +5,22 @@ import MarkdownIt from "markdown-it";
 import hljs from "highlight.js";
 import { load } from "cheerio";
 import manifest from "../legacy_paths.json";
-import { categoryLabel, logical, subject, levels, type Note } from "./catalog";
+import {
+  categoryLabel,
+  logical,
+  subject,
+  levels,
+  treeFor,
+  type Folder,
+  type Note,
+} from "./catalog";
 export const legacy: Record<string, string> = manifest.paths;
+const legacyByTarget = new Map<string, string[]>();
+for (const [oldSlug, targetSlug] of Object.entries(legacy)) {
+  const list = legacyByTarget.get(targetSlug);
+  if (list) list.push(oldSlug);
+  else legacyByTarget.set(targetSlug, [oldSlug]);
+}
 export const slugify = (s: string) =>
   s
     .toLowerCase()
@@ -26,7 +40,11 @@ const md: MarkdownIt = new MarkdownIt({
         "</code></pre></div>"
       );
     } catch {
-      return "";
+      return (
+        '<div class="highlight"><pre><code class="hljs">' +
+        md.utils.escapeHtml(code) +
+        "</code></pre></div>"
+      );
     }
   },
 });
@@ -56,6 +74,25 @@ export function renderMarkdown(content: string, slug: string) {
   }
   const html = md.renderer.render(tokens, md.options, {});
   const $ = load(html, null, false);
+  $("script, iframe, object, embed, form, style, link, meta, base").remove();
+  $("*").each((_, el) => {
+    const attribs = (el as { attribs?: Record<string, string> }).attribs;
+    if (!attribs) return;
+    for (const [attr, val] of Object.entries(attribs)) {
+      const lower = attr.toLowerCase();
+      if (lower.startsWith("on")) {
+        $(el).removeAttr(attr);
+      } else if (
+        (lower === "href" ||
+          lower === "src" ||
+          lower === "action" ||
+          lower === "formaction") &&
+        /^\s*(?:javascript:|vbscript:|data:text\/html)/i.test(val)
+      ) {
+        $(el).removeAttr(attr);
+      }
+    }
+  });
   $("a[href]").each((_, el) => {
     const href = $(el).attr("href")!;
     if (/^(?:[a-z][a-z\d+.-]*:|\/|#)/i.test(href)) return;
@@ -80,6 +117,8 @@ const root = path.join(process.cwd(), "knowledge");
 const cached = new Map<string, { stamp: string; doc: Note }>();
 let lastScan = 0;
 let docs: Note[] = [];
+let bySlug = new Map<string, Note>();
+let cachedTree: Map<string, Folder> | null = null;
 function files(dir: string): string[] {
   return fs
     .readdirSync(dir, { withFileTypes: true })
@@ -93,7 +132,11 @@ function files(dir: string): string[] {
     );
 }
 export function getDocs(): Note[] {
-  if (docs.length && Date.now() - lastScan < 1500) return docs;
+  if (
+    docs.length &&
+    (process.env.NODE_ENV === "production" || Date.now() - lastScan < 1500)
+  )
+    return docs;
   const next: Note[] = [];
   const alive = new Set<string>();
   for (const file of files(root)) {
@@ -115,7 +158,11 @@ export function getDocs(): Note[] {
     }
     const { html, toc } = renderMarkdown(parsed.content, slug);
     const $ = load(html);
-    const full = load(html);
+    const links = $('a[href^="/doc/"]')
+      .map((_, e) =>
+        decodeURIComponent($(e).attr("href")!.slice(5).split(/[?#]/)[0]),
+      )
+      .get();
     $("script,style,pre").remove();
     const searchable = $.root().text().replace(/\s+/g, " ").trim();
     const category = subject(slug);
@@ -144,11 +191,7 @@ export function getDocs(): Note[] {
       excerpt: searchable.slice(0, 180),
       searchText: searchable,
       searchFolded: searchable.toLowerCase(),
-      links: full('a[href^="/doc/"]')
-        .map((_, e) =>
-          decodeURIComponent(full(e).attr("href")!.slice(5).split(/[?#]/)[0]),
-        )
-        .get(),
+      links,
       catalogFolder: key.includes("/")
         ? key.slice(0, key.lastIndexOf("/"))
         : "",
@@ -157,9 +200,7 @@ export function getDocs(): Note[] {
           .split("/")
           .slice(0, -1)
           .find((p) => levels[p]) || "",
-      legacySlugs: Object.entries(legacy)
-        .filter(([, v]) => v === slug)
-        .map(([k]) => k),
+      legacySlugs: legacyByTarget.get(slug) || [],
       isContents: key.split("/").at(-1) === "_contents",
     };
     cached.set(file, { stamp, doc });
@@ -167,8 +208,19 @@ export function getDocs(): Note[] {
   }
   for (const key of cached.keys()) if (!alive.has(key)) cached.delete(key);
   docs = next;
+  bySlug = new Map(docs.map((d) => [d.slug, d]));
+  cachedTree = null;
   lastScan = Date.now();
   return docs;
+}
+export function getDoc(slug: string): Note | undefined {
+  getDocs();
+  return bySlug.get(slug);
+}
+export function getTree(): Map<string, Folder> {
+  const list = getDocs();
+  if (!cachedTree) cachedTree = treeFor(list);
+  return cachedTree;
 }
 export function search(query: string, domain: string) {
   const q = query.slice(0, 200).trim().toLowerCase();
@@ -236,6 +288,7 @@ export function search(query: string, domain: string) {
 }
 export function related(current: Note, docs: Note[]) {
   const seen = new Set<string>();
+  const outLinks = new Set(current.links);
   return docs
     .filter(
       (d) =>
@@ -243,7 +296,7 @@ export function related(current: Note, docs: Note[]) {
         d.title.toLowerCase() !== current.title.toLowerCase(),
     )
     .map((doc) => {
-      const out = current.links.includes(doc.slug),
+      const out = outLinks.has(doc.slug),
         back = doc.links.includes(current.slug),
         near =
           doc.slug.slice(0, doc.slug.lastIndexOf("/")) ===

@@ -33,18 +33,18 @@
   - [x] Environment and 642-doc Flask test client verified
   - [x] Phase 1: `app.py` sequential reading navigation (`prev_doc` / `next_doc` calculated per category)
   - [x] Phase 2: `static/css/style.css` Wabi-Sabi luxury styling (ambient radial glow, sculpted washi cards, Japanese stamps/seals, toast notifications, search filter pills, card elevation hover effects)
-  - [x] Phase 3: `templates/layout.html` search domain filter chips (All, Languages, Mnemonics, Code, Philosophy, Other), traditional Inkan `知` seal stamp, sidebar active doc indicator, toast container
-  - [x] Phase 4: `templates/index.html` Knowledge Garden hero with calligraphy watermark (`庭`), sculpted metric cards, domain directory with kanji stamps (`語`, `記`, `術`, `考`, `書`), quote banner
+  - [x] Phase 3: `templates/layout.html` search domain filter chips (All, Languages, Mnemonics, Code, Philosophy, Other), traditional Inkan `çŸ¥` seal stamp, sidebar active doc indicator, toast container
+  - [x] Phase 4: `templates/index.html` Knowledge Garden hero with calligraphy watermark (`åº­`), sculpted metric cards, domain directory with kanji stamps (`èªž`, `è¨˜`, `è¡“`, `è€ƒ`, `æ›¸`), quote banner
   - [x] Phase 5: `templates/doc.html` action bar (copy permalink + toast feedback), prev/next note navigation cards, heading `#` hover anchors, metadata badges
-  - [x] Phase 6: `templates/404.html` Wabi-Sabi luxury polish with calligraphy watermark (`無`), search modal trigger, domain chips
+  - [x] Phase 6: `templates/404.html` Wabi-Sabi luxury polish with calligraphy watermark (`ç„¡`), search modal trigger, domain chips
   - [x] Phase 7: Comprehensive Flask test client verification (200 OK on `/`, `/api/search.json` 642 entries, sample doc routes, prev/next cards verified, 0 leftover `.md` hrefs, 404 handler)
 - **Actions Taken:**
   1. Updated `app.py` `doc_detail(slug)` to compute `prev_doc` and `next_doc` for the current note within its category, passing them to Jinja rendering.
   2. Implemented luxury design tokens in `static/css/style.css`: ambient radial background glow, refined dark mode contrast, card shadows, `.washi-card` hover micro-elevations, Inkan seals (`.stamp-seal`), domain stamps (`.stamp-kanji`), toast notifications (`.toast-notification`), search domain filter chips (`.search-filter-pill`), and adjacent note navigation cards (`.doc-nav-card`).
-  3. Upgraded `templates/layout.html`: added Inkan `知` seal stamp to mobile and desktop headers, dynamic domain filter pills in search modal with instant live filtering, `window.showToast` helper, and active note indicator in the sidebar navigation.
-  4. Transformed `templates/index.html`: added atmospheric calligraphy watermark `庭`, sculpted stats cards with kanji stamps, interactive domain cards with category-specific stamps (`語`, `記`, `術`, `考`, `書`), and a philosophical quote banner.
+  3. Upgraded `templates/layout.html`: added Inkan `çŸ¥` seal stamp to mobile and desktop headers, dynamic domain filter pills in search modal with instant live filtering, `window.showToast` helper, and active note indicator in the sidebar navigation.
+  4. Transformed `templates/index.html`: added atmospheric calligraphy watermark `åº­`, sculpted stats cards with kanji stamps, interactive domain cards with category-specific stamps (`èªž`, `è¨˜`, `è¡“`, `è€ƒ`, `æ›¸`), and a philosophical quote banner.
   5. Refined `templates/doc.html`: added quick action bar (one-click permalink copy with toast, serif/sans toggle, zen mode), sequential previous/next note navigation cards at the bottom, and heading hover anchors (`#`).
-  6. Enhanced `templates/404.html` with watermark calligraphy `無`, search trigger button, and suggested domain chips.
+  6. Enhanced `templates/404.html` with watermark calligraphy `ç„¡`, search trigger button, and suggested domain chips.
   7. Ran automated Flask test client verification script via `.\venv\Scripts\python.exe`: tested `/`, `/api/search.json` (642 entries), sample doc routes across languages, tools, and mnemonics, verified 0 leftover `.md` hrefs, and confirmed 404 response.
 - **Next Steps:**
   - Expand thin `usage.md` stubs with per-unit content.
@@ -77,7 +77,7 @@
 
 - **Agent**: Antigravity (Gemini)
 - **Environment**: Antigravity IDE
-- **Task**: Glassmorphism Design Overhaul � Frosted Glass UI
+- **Task**: Glassmorphism Design Overhaul — Frosted Glass UI
 - **Actions Taken**:
   - Implemented Phase 1 & 2: Added Glassmorphism tokens (--glass-blur, --glass-saturation), updated style.css classes (washi-card, glass-btn, etc.)
   - Implemented Phase 3: Added animated mesh gradient in CSS.
@@ -401,7 +401,7 @@
 - **Runtime:** Existing Nextproduction previewexec19335 on127.0.0.1:5000serves updatedMarkdown; nonewproductionbuild/appUIchanges needed or performed. QAagenttabclosed; English/Japanese/Korean proof screenshots outside repo. No Docker/externalhosting/commit/push.
 - **Next:** Grammar remains user-selected focus inthese three languages. Review retained longbanks andoriginalexamples not covered byfreshteachingcores; don't claim exhaustive grammar/audio/exam coverage. Older vocabulary/Chinese/other-subject backlog remains deferred unless userredirects.
 
-## Session 037 - 2026-10-25–26
+## Session 037 - 2026-10-25â€“26
 - **Agent:** Codex with three language editors and rotated independent reviews.
 - **Task/Status:** Retained A1grammar01-05 complete,60candidates inspected;41changed (English13,Japanese15,Korean13).19unchanged candidates/1307unchanged Markdown. New036entries frozen.
 - **Changes:** Source-backed grammar rules/forms/examples/translations/keys; unique mirror additions retained. No extra introductory boilerplate. Three peer reviews complete, Korean adjacent time/register inconsistencies resolved; no open changed-text findings.
@@ -412,18 +412,18 @@
 ## Session 038 - 2026-10-26
 - **Agent:** Codex root; no new delegates or independent peer review in038.
 - **Task/Status:** User asks continue grammar only. Retained A2unit06 English/Japanese/Korean complete for selected rules/examples/keys.12candidates,9changed (3perlanguage),3primaryusage unchanged,1339otherMarkdown byte-identical after037.
-- **Changes:** Englishcomparison/between-among/bored meaning; Japanesecontraction/invitations/negativepreparation/subject-focus/purpose/tari/humblebase; Koreanrelative process-time/predicate-vsmodifier/guessforms/disconnectbase/quantity/before-after.36editorial operations,66physical replacements including mirrors/clarities, not independent error count.035–037 changes retained.
+- **Changes:** Englishcomparison/between-among/bored meaning; Japanesecontraction/invitations/negativepreparation/subject-focus/purpose/tari/humblebase; Koreanrelative process-time/predicate-vsmodifier/guessforms/disconnectbase/quantity/before-after.36editorial operations,66physical replacements including mirrors/clarities, not independent error count.035â€“037 changes retained.
 - **Review:** Primary sources linked in reports/session038/README.md and exact edits.json. Cambridge403 and large HRD PDF limits explicit. Final context review aligned adjacent Japanese purpose label and moved English explanatory prose below intact table. No exhaustive phonetic/audio/cultural/exam claim.
 - **Preservation/Checks:** PASS338oldIDs/alloldinternal links/metadata/036prefixbytes,44currentinternal links; sourceplan --check PASS. Fullcorpus PASS1348docs/1217legacytargets/links/fragments/IDs/hierarchy/search before final English paragraph relocation. Final scope/layout (two12-row tables)/typecheck/22HTTP PASS after layoutfix.58localreportlinks and whitespace PASS. No app/build/newbrowser/commit/push/deploy.
-- **Artifacts/Handoff:** reports/session038/{README.md,verification.json,edits.json,http.json,checks.json},scripts/editorial/session038 guarded editor/data/verifier/HTTP. Immutable grammar-before-session038 snapshot outside repo; never overwrite or blindly reapply after manualchanges. Continue retained grammar07–15 of English/Japanese/Korean; other subjects/vocab/dialogue/reading/test deferred.
+- **Artifacts/Handoff:** reports/session038/{README.md,verification.json,edits.json,http.json,checks.json},scripts/editorial/session038 guarded editor/data/verifier/HTTP. Immutable grammar-before-session038 snapshot outside repo; never overwrite or blindly reapply after manualchanges. Continue retained grammar07â€“15 of English/Japanese/Korean; other subjects/vocab/dialogue/reading/test deferred.
 
 ## Session 039 - 2026-10-26
-- **Agent:** Codex root. **Request:** prepare everything for Git, including accumulated035–038 work. No commit/push requested or performed.
+- **Agent:** Codex root. **Request:** prepare everything for Git, including accumulated035â€“038 work. No commit/push requested or performed.
 - **Status:** Ready for commit:271files staged (197modified,58added,16legacy deletions),180grammarMarkdown. No knowledge deletion,unexpected newfile,unstaged or untracked change. Git identity configured; values not printed. Main/basefb2eec9 retained; no remote fetch/auth/network publication.
 - **Changes:** .gitignore protects.env variants and permits sample templates. All validated cleanup/tools/docs/editorial reports/grammar changes staged through an explicit literal NUL-pathspec manifest; no temporary build/env/dependency artifacts staged. Proposed commit message outside repo.
 - **Checks:** TypeScript PASS; contents PASS131pages/38manual/1515links/619oldIDs,42pendinggeneratedrefresh unapplied,0knowledgewrites. Fullcorpus PASS1348docs/1217legacytargets/links/fragments/IDs/hierarchy/search. Fresh isolated Next16.4.2 webpackproduction build PASS with Node-onlyPATH; initial sandboxEPERM resolved by permitted rerun.25newbuildHTTP PASS including all12grammar candidates/assets/Pythoncourse/search/preview/308query/404. Originalpreview5000 health200.1348notes byte-identical to preflight snapshot.9ignorecases PASS; credential-literal patterns0candidates/0trackedenv-buildartifacts; whitespace/scope checks PASS.
 - **Cleanup:** Temporaryserver5001 stopped afteridentitycheck; buildroot validated, dependencyjunction separately removed, recursivecleanup only after confirming no otherreparsepoints. Originalnode_modules andlivepreview preserved. Snapshot/commitmessage/pathspec/indexevidence remain outside repo.
-- **Artifacts/Next:** reports/session039/README.md,checks.json,http.json; .agentsstate/plan. Finalrestage includes this append-only history. No commit,push,Docker or externaldeployment. Next Git action requires user instruction; grammar07–15 remains content backlog.
+- **Artifacts/Next:** reports/session039/README.md,checks.json,http.json; .agentsstate/plan. Finalrestage includes this append-only history. No commit,push,Docker or externaldeployment. Next Git action requires user instruction; grammar07â€“15 remains content backlog.
 
 ## Session 040 - 2026-10-26
 - **Agent/Request:** Codex root; check Railway andGitHubPages scripts after Gitprep. Audit complete; no full staticconversion or remote deployment inferred.
@@ -431,7 +431,7 @@
 - **Fixture Limits:** First externaljunctionbuild skipped27outside traces and was not accepted as packagingproof. Flattening pnpm links in a relocated Windowscopy broke@swc/helpers lookup; copy rejected. Final proof retained originalstandalone link topology,25internal/0external targets,and disabledparentdependency fallback. Runtimeconfig unchanged. DockerCLI absent: no Linuxcontainer,Node22container execution,remoteaccountsettings or externaldeploy verified.
 - **Pages:** No .github/workflow/staticexport; current force-dynamic routes,Request search,missinggenerateStaticParams,server308androotabsolute paths incompatible with staticPages. OfficialNext/GitHub docs checked; DEPLOYMENT.md explains separate requiredadaptation. No brokenworkflow added/no fullconversion claimed.
 - **Checks/Preservation:** pnpmtypecheck/contentsverify/fullcorpus1348docs1217legacytargets PASS.0knowledgewrites/1348SHA unchanged;42pendingcontentsrefresh notapplied. Documentationlinks PASS. Originalsource/dependencies/preview5000 intact. Testports5002/5003 stopped; threefixturefolders removed after separate unlinkof187reparsepoints withvalidatedtargets.
-- **Artifacts/Git:** DEPLOYMENT.md,README/MIGRATIONlinks,reports/session040/{README.md,build.json,start.json,standalone-http.json,pages.json,checks.json},agenttracking. Prior271staged content preserved; final278files staged(197M/65A/16legacyD),no unintendedsource edits/commit/push. Temporaryhash/indexevidence outside repo deploy040. Grammar07–15 remains deferredcontentbacklog.
+- **Artifacts/Git:** DEPLOYMENT.md,README/MIGRATIONlinks,reports/session040/{README.md,build.json,start.json,standalone-http.json,pages.json,checks.json},agenttracking. Prior271staged content preserved; final278files staged(197M/65A/16legacyD),no unintendedsource edits/commit/push. Temporaryhash/indexevidence outside repo deploy040. Grammar07â€“15 remains deferredcontentbacklog.
 
 
 ## Session 041 - 2026-10-26
@@ -442,3 +442,20 @@
 
 - **Publication Complete:** Content commit a00b6305980a039393c89bba76290e544b1c342b pushed normally to origin/main; GitHub refs/heads/main independently verified equal via ls-remote. Working tree clean after content push. Audited source/tree preserved exactly except three mandatory tracking files. No forcepush or remote hosting deployment. Completion tracking committed/pushed separately; final transport verification saved outside repository.
 - **Final Milestones:** [x] Actualindex audit; [x] fetch/no divergence; [x] commit/push; [x] remote content SHA verification and completed handoff.
+
+
+## Session 042 - 2026-12-19
+- **Agent/Request:** Antigravity; user asked to apply the newly installed skills (`graphify`, `superpowers`, `ponytail`, `unslop`) and put the `materials` repository in order.
+- **Git & Root Hygiene:** Backed up broken `.git` (`HEAD` was `ref: refs/heads/.invalid`, 0 objects) to scratch, configured `remote.origin.fetch`, fetched `origin/main` (`27875600c6876334180dccf9b2be79a391d8183b`), ran `git reset --mixed origin/main` and set upstream `origin/main`. Working tree matched `origin/main` cleanly with 0 unexpected changes in `knowledge/`. Verified `apply034b.txt`, `check034.txt`, and `out034.txt` are tracked in `origin/main`, so they were not deleted and were logged in the audit.
+- **Dependencies & Verification:** Installed `pnpm@11.25.0` globally and ran `pnpm install --frozen-lockfile` (74 packages, PASS). Fresh verification runs: `pnpm typecheck` PASS, `pnpm contents:verify` PASS (1348 docs, 131 contents, 38 manual preserved, 1515 links, 619 prior IDs, 42 pending refresh unapplied, 0 writes), `pnpm verify` PASS (1348 docs, 1217 legacy targets), `pnpm build` PASS on retry (Next.js 16.4.2 Turbopack; first run stopped on Next.js security advisory notice).
+- **Skill Audits:** Built code-only `graphify` AST graph over `app/`, `lib/`, `components/`, `scripts/` (82 files, 601 nodes, 1115 edges, 30 communities, 0 import cycles; `graphify-out/` added to `.gitignore`). Wrote ranked `ponytail-audit`, `graph-summary`, `unslop-audit` (Light slop, audit only — no CSS/JS edits), and index README in `reports/session042/`.
+- **Milestones:** [x] Git repair & junk check; [x] Dependencies & full verification; [x] Skill audits (`ponytail-audit`, `graphify`, `unslop`); [x] Tracking updated. No `knowledge/` edits, no app source edits, no commit or push.
+
+
+## Session 043 - 2026-12-19
+- **Agent/Request:** Antigravity; user confirmed fixing the Session 042 audit findings and committing locally.
+- **Dependencies & Cleanup:** Upgraded `next` `16.4.2 -> 16.5.3` (resolving security advisory), removed unused `prettier` devDependency, and removed 3 tracked Session 034 root error logs (`apply034b.txt`, `check034.txt`, `out034.txt`).
+- **Application Fixes:** Hardened `lib/knowledge.ts` (sanitized dangerous raw HTML tags/event handlers/`javascript:`/`vbscript:`/`data:text/html` URLs while preserving `<details>`/`<summary>` and relative `javascript/...` note paths; added production-only indefinite doc cache TTL; eliminated double `cheerio.load` and O(N×M) legacy scan; added `getDoc()` and `getTree()` O(1) caches; fixed `hljs` catch fallback; used `Set` in `related()`). Updated `app/page.tsx`, `app/doc/[...slug]/page.tsx`, `app/api/preview/[...slug]/route.ts`, and `components/shell.tsx` to use cached lookups.
+- **UI & JS Polish:** Added null guards across `public/static/js/site.js` and removed dead `.collection-tabs` handler; removed dead Pygments rules, `.liquid-surface`, decorative `.status-dot`, uppercase tracked labels, and purple theme remnants from `public/static/css/style.css` and `components/shell.tsx`; aligned code blocks with `highlight.css`. All `localStorage` keys and offline assets preserved.
+- **Verification:** `pnpm typecheck` PASS, `pnpm contents:verify` PASS (1348 docs, 131 contents, 38 manual, 1515 links, 619 prior IDs, 0 writes), `pnpm verify` PASS (1348 docs, 1217 legacy targets, plus HTML sanitization regression check), `pnpm build` PASS (Next.js 16.5.3 Turbopack), and 9/9 live HTTP smoke checks on port 5055 PASS (including 308 legacy redirect with query preservation and 404).
+- **Milestones:** [x] Next.js security upgrade & root log cleanup; [x] Knowledge/route fixes; [x] JS hardening & CSS/UI polish; [x] Full verification & HTTP smoke test; [x] Tracking updated & local commit created (no push, 0 `knowledge/` edits).

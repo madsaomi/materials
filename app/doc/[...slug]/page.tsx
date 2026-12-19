@@ -1,6 +1,6 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import { Shell, Icon } from "../../../components/shell";
-import { getDocs, legacy, related } from "../../../lib/knowledge";
+import { getDoc, getDocs, legacy, related } from "../../../lib/knowledge";
 import { label, folderUrl, docUrl, order } from "../../../lib/catalog";
 export const dynamic = "force-dynamic";
 type Props = {
@@ -11,14 +11,14 @@ export async function generateMetadata({ params }: Props) {
   const slug = (await params).slug.join("/");
   return {
     title:
-      (getDocs().find((d) => d.slug === slug)?.title || "Заметка не найдена") +
+      (getDoc(slug)?.title || "Заметка не найдена") +
       " · Chishiki",
   };
 }
 export default async function Document({ params, searchParams }: Props) {
   const slug = (await params).slug.join("/");
+  const doc = getDoc(slug);
   const docs = getDocs();
-  const doc = docs.find((d) => d.slug === slug);
   if (!doc) {
     if (legacy[slug]) {
       const query = new URLSearchParams();
@@ -136,7 +136,6 @@ export default async function Document({ params, searchParams }: Props) {
           {suggestions.length > 0 && (
             <section className="related-notes" aria-labelledby="related-title">
               <div className="related-heading">
-                <span className="eyebrow">ПРОДОЛЖИТЬ ТЕМУ</span>
                 <h2 id="related-title">Связанные заметки</h2>
               </div>
               <div className="related-grid">

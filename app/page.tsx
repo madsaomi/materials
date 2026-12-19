@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { Shell, Icon } from "../components/shell";
-import { getDocs } from "../lib/knowledge";
-import { treeFor, folderUrl, docUrl, label } from "../lib/catalog";
+import { getTree } from "../lib/knowledge";
+import { folderUrl, docUrl, label } from "../lib/catalog";
 export const dynamic = "force-dynamic";
 export default async function Home({
   searchParams,
@@ -12,7 +12,7 @@ export default async function Home({
   const string = (k: string) =>
     typeof params[k] === "string" ? (params[k] as string) : "";
   const folder = string("folder") || string("category").replaceAll(" / ", "/");
-  const tree = treeFor(getDocs());
+  const tree = getTree();
   const node = tree.get(folder);
   if (!node) notFound();
   const sort = string("sort") === "recent" ? "recent" : "title";
