@@ -467,5 +467,24 @@
     },
     "knowledgeEdits": 0,
     "pushed": false
+  },
+  "session044": {
+    "date": "2026-12-19",
+    "status": "complete",
+    "changes": [
+      "Removed 145 lines of verified dead legacy theme CSS from public/static/css/style.css (now 48479 bytes / 415 lines, balanced braces)",
+      "Scoped tsconfig.json include to active app files and 4 active TS maintenance scripts (historical scripts preserved on disk)",
+      "Added scripts/test-http.mjs and pnpm test:http (10 HTTP smoke checks)"
+    ],
+    "checks": {
+      "cssBraces": "PASS (553/553)",
+      "typecheck": "PASS",
+      "contentsVerify": "PASS (1348 docs, 0 writes)",
+      "verify": "PASS (1348 docs, 1217 legacy targets)",
+      "build": "PASS (Next.js 16.5.3 Turbopack)",
+      "testHttp": "PASS (10/10 checks)"
+    },
+    "knowledgeEdits": 0,
+    "pushed": false
   }
 }

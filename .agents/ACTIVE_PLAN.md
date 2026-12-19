@@ -352,3 +352,12 @@ Session042 completed 2026-12-19: repaired broken .git (mixed reset to origin/mai
 - [x] Update .agents tracking and create local git commit (no push).
 
 Session043 completed 2026-12-19: upgraded next 16.4.2 -> 16.5.3, removed unused prettier and 3 tracked Session 034 failure logs, hardened lib/knowledge.ts (raw HTML XSS sanitization preserving details/summary and javascript/ relative links, production cache TTL, single cheerio pass, O(1) legacy/slug/tree lookups, hljs catch fallback, Set lookup in related()), hardened site.js with null guards, and cleaned dead Pygments/Liquid Atlas CSS + purple remnants in style.css and shell.tsx. typecheck, contents:verify, verify (1348 docs, 1217 legacy targets), build (Next.js 16.5.3), and 9/9 live HTTP smoke checks PASS. Committed locally; no push, 0 knowledge/ edits.
+
+## Session 044 - CSS cleanup, scripts typecheck scope, and HTTP smoke test (COMPLETE)
+- [x] Audit active vs dead CSS selectors in public/static/css/style.css and inspect tsconfig.json.
+- [x] Remove verified dead legacy theme blocks from public/static/css/style.css while preserving all active UI, responsive, print, and dark-mode rules.
+- [x] Exclude historical one-off scripts from tsconfig.json typecheck (preserving files) and add scripts/test-http.mjs + pnpm test:http.
+- [x] Run pnpm typecheck, contents:verify, verify, build, and pnpm test:http.
+- [x] Update .agents tracking and commit locally (no push).
+
+Session044 completed 2026-12-19: removed 145 lines of verified dead legacy theme CSS from public/static/css/style.css (0 hits across app/components/lib/site.js), scoped tsconfig.json include to active app + 4 active TS maintenance scripts (preserving all historical scripts on disk), and added scripts/test-http.mjs wired to `pnpm test:http`. typecheck, contents:verify, verify (1348 docs, 1217 legacy targets), build (Next.js 16.5.3), and pnpm test:http (10/10 checks) PASS. Committed locally; no push, 0 knowledge/ edits.

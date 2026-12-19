@@ -8,6 +8,7 @@
     "start": "node scripts/start.mjs",
     "typecheck": "tsc --noEmit",
     "verify": "tsx scripts/verify-next.ts",
+    "test:http": "node scripts/test-http.mjs",
     "contents:refresh": "tsx scripts/refresh-contents.ts",
     "contents:verify": "tsx scripts/verify-contents.ts",
     "notes:markers": "tsx scripts/check-unit-markers.ts"
