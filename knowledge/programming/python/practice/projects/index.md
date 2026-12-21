@@ -952,7 +952,7 @@ if __name__ == "__main__":
 - Inline-режим
 - Поддержка файлов и фото
 - Кнопка «Напоминание» (APScheduler)
-- Хостинг наRailway/Render
+- Хостинг на Railway/Render
 
 ---
 
