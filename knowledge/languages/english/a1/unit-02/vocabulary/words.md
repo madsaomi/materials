@@ -49,6 +49,11 @@ I open the shop at nine. I have lunch at one. I don't work on Sundays. О ней
 <details>
 <summary>Открыть прежнюю подборку</summary>
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Связывайте новые слова и идиомы в живые динамические сюжеты: [Каталог цепочек и пегов](../../../../../mnemonics/foundation/core-techniques/chains-pegs.md).
+> Размещайте тематические группы слов по комнатам: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 | № | Word | Part of Speech | Russian Translation | Example |
 |----|------|----------------|---------------------|---------|
 | 71 | eat | verb | есть | I eat breakfast. |

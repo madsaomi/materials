@@ -1,5 +1,10 @@
 # Unit 06 — Weather and Nature (A2-B1 Level)
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Связывайте новые слова и идиомы в живые динамические сюжеты: [Каталог цепочек и пегов](../../../../../mnemonics/foundation/core-techniques/chains-pegs.md).
+> Размещайте тематические группы слов по комнатам: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 ## 6.1. Weather Vocabulary
 
 | English | IPA | Russian | Example |

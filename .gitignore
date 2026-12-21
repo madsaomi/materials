@@ -1,34 +1,12 @@
-# obsidian local workspace settings
+# Obsidian local workspace settings
 .obsidian/
 
-# vscode user settings
-.vscode/
-
-
-# environment variables
-.env
-.env.*
-!.env.example
-!.env.*.example
-
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.venv/
-venv/
-
-# macOS-specific files
+# OS / editor files
 .DS_Store
-
-# jetbrains setting folder
+Thumbs.db
+.vscode/
 .idea/
 
-# Next.js
-node_modules/
-.next/
-out/
-*.tsbuildinfo
-
-# Graphify knowledge graph output
-graphify-out/
+# Optional Python helper caches
+__pycache__/
+*.py[cod]

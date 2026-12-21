@@ -1,3 +1,13 @@
+---
+language: english
+unit: 15
+level: B1
+type: grammar-usage
+tags:
+  - language/english
+  - unit/15
+  - grammar/nuances
+---
 # Английский · Урок 15 — применение: Выбор времени по смыслу сообщения
 
 ## Ситуация: отчёт о работе клуба
@@ -63,14 +73,46 @@ Could you send me the file, please? Это вопросительная форм
 
 
 
+## Дополнительные объяснения исходной версии
+
+# Unit 15 — Тонкости грамматики и типичные ошибки (English)
+
+> 📌 **Тема юнита:** Comprehensive Tense Synthesis, Russian Interference, and Politeness
+
+## 1. Прагматические нюансы и скрытые правила
+
+### Top Russian interference error: 'Since 2 years I am working here'
+✅ 'I have been working here for 2 years'. Для продолжающейся работы до настоящего возможны I have been working here for two years и I have worked here for two years. Состояния вроде know обычно имеют Perfect Simple. Начало в прошлом не требует Continuous автоматически.
+
+### Conditional I vs Conditional II
+'If it rains, we will stay at home' (Real future: Present Simple + will). 'If I were rich, I would buy an island' (Hypothetical unreal: Past Subjunctive + would). В обычной модели будущего условия после if используют Present Simple. Это не запрет will/would после if во всех значениях: if может вводить косвенный вопрос или вежливую просьбу.
+
+### Indirect polite questions
+Instead of 'Where is the station?', use: 'Could you tell me where the station is?' (Notice the word order reverts to positive: subject before verb!).
+
+---
+
+## 2. Ловушки перевода и типичные ошибки русскоязычных учащихся
+
+- ❌ If it will rain tomorrow, I will stay home
+  ✅ If it rains tomorrow, I will stay home — В этом обычном будущем условии после if нужен Present Simple. Не переносите правило на if со значением «ли» в косвенном вопросе: I wonder if it will rain.
+
+- ❌ Could you tell me where is the bank?
+  ✅ Could you tell me where the bank is? — In indirect questions, subject precedes the verb.
+
+---
+
+## 3. Навигация
+
+- [← Обзор юнита](../overview.md)
+- [Базовая грамматика](core.md)
+- [Словарь](../vocabulary/words.md)
+- [Упражнения](../practice/exercises.md)
+- [Тест](../test.md)
+
 ## Учебный маршрут
 
 [Обзор урока](../overview.md) · [Подробная грамматика](core.md) · [Практика](../practice/exercises.md) · [Проверка знаний](../test.md)
-
-
-<span id="1-common-usage-patterns" aria-hidden="true"></span>
-<span id="2-common-mistakes-tips" aria-hidden="true"></span>
-<span id="3-additional-examples" aria-hidden="true"></span>
 
 </details>
 

@@ -1,3 +1,13 @@
+---
+language: english
+unit: 5
+level: A1
+type: overview
+tags:
+  - language/english
+  - unit/05
+  - overview
+---
 # Английский · Урок 05 — Количество: предметы и вещество
 
 Этот урок организован вокруг задачи: **количество: предметы и вещество**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -56,6 +66,14 @@ I need some information. / I need a piece of information. Артикль an пе
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Как работает память — фундамент](../../../../mnemonics/foundation/foundations/how-memory-works.md)
+- [← Предыдущий юнит](../unit-04/overview.md)
+- [Следующий юнит →](../../a2/unit-06/overview.md)
+
+
+<span id="главная-тема-countable-vs-uncountable-nouns-and-foodarticle-nuances" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

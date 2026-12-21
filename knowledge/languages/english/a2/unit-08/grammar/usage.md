@@ -1,3 +1,13 @@
+---
+language: english
+unit: 8
+level: A2
+type: grammar-usage
+tags:
+  - language/english
+  - unit/08
+  - grammar/nuances
+---
 # Английский · Урок 08 — применение: Время: at / on / in
 
 ## Ситуация: согласовать встречу в библиотеке
@@ -61,14 +71,46 @@ We meet on Monday at 9. День недели требует on; точное в
 
 
 
+## Дополнительные объяснения исходной версии
+
+# Unit 08 — Тонкости грамматики и типичные ошибки (English)
+
+> 📌 **Тема юнита:** Time prepositions (at, on, in) and Schedule expressions
+
+## 1. Прагматические нюансы и скрытые правила
+
+### At, On, In for Time
+'At' for exact times (at 5:00, at midnight, at the weekend - UK). 'On' for days and dates (on Monday, on May 5th, on my birthday). 'In' for longer periods (in July, in 2026, in summer, in the morning).
+
+### No prepositions before: last, next, every, this
+❌ in next week -> ✅ next week. ❌ on every day -> ✅ every day. ❌ in this morning -> ✅ this morning.
+
+### Present Simple for fixed schedules
+The train leaves at 7:00 tomorrow morning представляет будущее как расписание. Present Simple — обычный выбор такого сообщения; другие формы возможны при другом акценте, например прогнозе или обещании.
+
+---
+
+## 2. Ловушки перевода и типичные ошибки русскоязычных учащихся
+
+- ❌ On the next week I will go
+  ✅ Next week I will go — Words like 'next', 'last', 'every' drop prepositions.
+
+- ❌ In Monday
+  ✅ On Monday — В этом временном сочетании нужен on Monday. Но next Monday не имеет on, а в разговоре сам on перед днём иногда опускается.
+
+---
+
+## 3. Навигация
+
+- [← Обзор юнита](../overview.md)
+- [Базовая грамматика](core.md)
+- [Словарь](../vocabulary/words.md)
+- [Упражнения](../practice/exercises.md)
+- [Тест](../test.md)
+
 ## Учебный маршрут
 
 [Обзор урока](../overview.md) · [Подробная грамматика](core.md) · [Практика](../practice/exercises.md) · [Проверка знаний](../test.md)
-
-
-<span id="1-common-usage-patterns" aria-hidden="true"></span>
-<span id="2-common-mistakes-tips" aria-hidden="true"></span>
-<span id="3-additional-examples" aria-hidden="true"></span>
 
 </details>
 

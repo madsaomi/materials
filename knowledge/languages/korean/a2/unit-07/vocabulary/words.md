@@ -1,5 +1,10 @@
 # Unit 07: 능력 — Способности и умения
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Закрепляйте чтение букв через образные ассоциации: [Хангыль через образы](../../../../../mnemonics/practice/languages-integration/hangul-korean.md).
+> Для лексики используйте метод фонетических связок и маршрутов: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 | 한국어 (Hangul) | Revised Romanization | Перевод на русский | Пример предложения |
 |---|---|---|---|
 | 할 수 있다 | hal su itda | уметь, иметь возможность | 나는 수영을 할 수 있어요. |

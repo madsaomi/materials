@@ -1,3 +1,13 @@
+---
+language: english
+unit: 6
+level: A2
+type: overview
+tags:
+  - language/english
+  - unit/06
+  - overview
+---
 # Английский · Урок 06 — Погода и ощущения: -ing / -ed
 
 Этот урок организован вокруг задачи: **погода и ощущения: -ing / -ed**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -56,6 +66,14 @@ interested: говорящий испытывает интерес. Interesting 
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Универсальная лексика: мнемоника для любого языка](../../../../mnemonics/practice/practical-domains/universal-vocabulary.md)
+- [← Предыдущий юнит](../../a1/unit-05/overview.md)
+- [Следующий юнит →](../unit-07/overview.md)
+
+
+<span id="главная-тема-weather-structures-and--ed-vs--ing-participial-adjectives" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

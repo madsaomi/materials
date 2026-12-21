@@ -1,3 +1,13 @@
+---
+language: english
+unit: 15
+level: B1
+type: overview
+tags:
+  - language/english
+  - unit/15
+  - overview
+---
 # Английский · Урок 15 — Выбор времени по смыслу сообщения
 
 Этот урок организован вокруг задачи: **выбор времени по смыслу сообщения**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -56,6 +66,14 @@ Could you send me the file, please? Это вопросительная форм
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Универсальная лексика: мнемоника для любого языка](../../../../mnemonics/practice/practical-domains/universal-vocabulary.md)
+- [← Предыдущий юнит](../unit-14/overview.md)
+- [Итоговое повторение →](../../reference/core/textbook.md)
+
+
+<span id="главная-тема-comprehensive-tense-synthesis-russian-interference-and-politeness" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

@@ -220,7 +220,6 @@ editorial_session: 33
 
 *Unit 03 Test Part 2 — Numbers, countable words, shopping. 75 questions with answers and scoring. Август 2026.*
 
-
 ## Проверка самостоятельной работы
 
 Решите задания выше до открытия ключа. Здесь сохранены ответы и пояснения исходного материала; допустимость иных вариантов зависит от контекста.

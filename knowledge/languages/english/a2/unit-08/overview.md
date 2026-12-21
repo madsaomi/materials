@@ -1,3 +1,13 @@
+---
+language: english
+unit: 8
+level: A2
+type: overview
+tags:
+  - language/english
+  - unit/08
+  - overview
+---
 # Английский · Урок 08 — Время: at / on / in
 
 Этот урок организован вокруг задачи: **время: at / on / in**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -56,6 +66,14 @@ We meet on Monday at 9. День недели требует on; точное в
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Универсальная лексика: мнемоника для любого языка](../../../../mnemonics/practice/practical-domains/universal-vocabulary.md)
+- [← Предыдущий юнит](../unit-07/overview.md)
+- [Следующий юнит →](../unit-09/overview.md)
+
+
+<span id="главная-тема-time-prepositions-at-on-in-and-schedule-expressions" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

@@ -1,3 +1,13 @@
+---
+language: english
+unit: 14
+level: B1
+type: overview
+tags:
+  - language/english
+  - unit/14
+  - overview
+---
 # Английский · Урок 14 — Прежние привычки: used to / would
 
 Этот урок организован вокруг задачи: **прежние привычки: used to / would**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -56,6 +66,14 @@ used to. Знание людей здесь — состояние; would для
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Универсальная лексика: мнемоника для любого языка](../../../../mnemonics/practice/practical-domains/universal-vocabulary.md)
+- [← Предыдущий юнит](../unit-13/overview.md)
+- [Следующий юнит →](../unit-15/overview.md)
+
+
+<span id="главная-тема-past-habits-used-to-vs-would-vs-past-simple" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

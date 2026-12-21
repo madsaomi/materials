@@ -1,3 +1,13 @@
+---
+language: english
+unit: 10
+level: A2
+type: overview
+tags:
+  - language/english
+  - unit/10
+  - overview
+---
 # Английский · Урок 10 — Рабочие привычки и третье лицо
 
 Этот урок организован вокруг задачи: **рабочие привычки и третье лицо**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -56,6 +66,14 @@ My brother doesn’t study at home. С окончанием does согласу�
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Универсальная лексика: мнемоника для любого языка](../../../../mnemonics/practice/practical-domains/universal-vocabulary.md)
+- [← Предыдущий юнит](../unit-09/overview.md)
+- [Следующий юнит →](../../b1/unit-11/overview.md)
+
+
+<span id="главная-тема-present-simple-for-workplace-facts-spelling-and-pronunciation-of--s-es" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

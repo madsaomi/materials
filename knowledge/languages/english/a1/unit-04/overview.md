@@ -1,3 +1,13 @@
+---
+language: english
+unit: 4
+level: A1
+type: overview
+tags:
+  - language/english
+  - unit/04
+  - overview
+---
 # Английский · Урок 04 — Чья вещь: притяжательность и have
 
 Этот урок организован вокруг задачи: **чья вещь: притяжательность и have**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -56,6 +66,14 @@ Does Tom have a sister? Tom has a sister. В вопросе показатель
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Словесная память: тексты и экзамены](../../../../mnemonics/advanced/practical-domains/verbatim-mastery.md)
+- [← Предыдущий юнит](../unit-03/overview.md)
+- [Следующий юнит →](../unit-05/overview.md)
+
+
+<span id="главная-тема-possessives-s-vs-of-have-got-and-verbs-of-liking" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

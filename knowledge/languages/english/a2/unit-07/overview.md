@@ -1,3 +1,13 @@
+---
+language: english
+unit: 7
+level: A2
+type: overview
+tags:
+  - language/english
+  - unit/07
+  - overview
+---
 # Английский · Урок 07 — Место и движение: in / into
 
 Этот урок организован вокруг задачи: **место и движение: in / into**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -56,6 +66,14 @@ into: The cat jumped into the box. Для нахождения без движе
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Универсальная лексика: мнемоника для любого языка](../../../../mnemonics/practice/practical-domains/universal-vocabulary.md)
+- [← Предыдущий юнит](../unit-06/overview.md)
+- [Следующий юнит →](../unit-08/overview.md)
+
+
+<span id="главная-тема-prepositions-of-place-in-on-at-and-movement-into-through-across" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

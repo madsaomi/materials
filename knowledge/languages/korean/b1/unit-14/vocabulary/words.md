@@ -1,5 +1,10 @@
 # Unit 14: 글말 — Письменная речь
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Закрепляйте чтение букв через образные ассоциации: [Хангыль через образы](../../../../../mnemonics/practice/languages-integration/hangul-korean.md).
+> Для лексики используйте метод фонетических связок и маршрутов: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 | 한국어 (Hangul) | Revised Romanization | Перевод на русский | Пример предложения |
 |---|---|---|---|
 | 그러나 | geureona | однако | 비싸요. 그러나 좋아요. |

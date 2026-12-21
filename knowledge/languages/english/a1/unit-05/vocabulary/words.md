@@ -49,6 +49,11 @@ two bottles of water; a loaf of bread; I don't need any rice. How many bottles? 
 <details>
 <summary>Открыть прежнюю подборку</summary>
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Связывайте новые слова и идиомы в живые динамические сюжеты: [Каталог цепочек и пегов](../../../../../mnemonics/foundation/core-techniques/chains-pegs.md).
+> Размещайте тематические группы слов по комнатам: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 ## 5.1. Food Vocabulary
 
 ### Meals

@@ -1,3 +1,13 @@
+---
+language: english
+unit: 3
+level: A1
+type: overview
+tags:
+  - language/english
+  - unit/03
+  - overview
+---
 # Английский · Урок 03 — Признак предмета и способ действия
 
 Этот урок организован вокруг задачи: **признак предмета и способ действия**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -56,6 +66,14 @@ He swims well. После swims описывается способ выполн
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Дворцы памяти: 15 маршрутов](../../../../mnemonics/foundation/core-techniques/palaces.md)
+- [← Предыдущий юнит](../unit-02/overview.md)
+- [Следующий юнит →](../unit-04/overview.md)
+
+
+<span id="главная-тема-adjectives-vs-adverbs-and-irregular-comparisons" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

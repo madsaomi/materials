@@ -1,3 +1,13 @@
+---
+language: english
+unit: 9
+level: A2
+type: grammar-usage
+tags:
+  - language/english
+  - unit/09
+  - grammar/nuances
+---
 # Английский · Урок 09 — применение: Опыт и завершённый момент прошлого
 
 ## Ситуация: записаться в спортивный клуб
@@ -61,14 +71,46 @@ I saw her yesterday. Yesterday задаёт завершённый момент 
 
 
 
+## Дополнительные объяснения исходной версии
+
+# Unit 09 — Тонкости грамматики и типичные ошибки (English)
+
+> 📌 **Тема юнита:** Present Perfect for experience vs Past Simple for specific time
+
+## 1. Прагматические нюансы и скрытые правила
+
+### The Golden Rule of English Tenses
+Завершённая прошлая рамка обычно ведёт к Past Simple; опыт/результат, рассматриваемый из настоящего, — к Present Perfect. Отсутствие даты не требует Perfect: I dropped the card and picked it up — цепочка прошлых событий. Незавершённый период также может быть назван: I have read two pages today. [British Council: Present Perfect](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect).
+
+### Been to vs Gone to
+'He has been to Paris' = He visited Paris and returned back home. 'He has gone to Paris' = He is still in Paris right now (or on his way there).
+
+### Since vs For
+'For' + duration (for 5 years, for two hours). 'Since' + starting point (since 2018, since Monday, since 9 o'clock).
+
+---
+
+## 2. Ловушки перевода и типичные ошибки русскоязычных учащихся
+
+- ❌ I have seen him yesterday
+  ✅ I saw him yesterday — 'Yesterday' specifies past time, strictly requiring Past Simple.
+
+- ❌ I live here since 5 years
+  ✅ I have lived here for 5 years — Duration requires 'for', and ongoing states from the past require Present Perfect.
+
+---
+
+## 3. Навигация
+
+- [← Обзор юнита](../overview.md)
+- [Базовая грамматика](core.md)
+- [Словарь](../vocabulary/words.md)
+- [Упражнения](../practice/exercises.md)
+- [Тест](../test.md)
+
 ## Учебный маршрут
 
 [Обзор урока](../overview.md) · [Подробная грамматика](core.md) · [Практика](../practice/exercises.md) · [Проверка знаний](../test.md)
-
-
-<span id="1-common-usage-patterns" aria-hidden="true"></span>
-<span id="2-common-mistakes-tips" aria-hidden="true"></span>
-<span id="3-additional-examples" aria-hidden="true"></span>
 
 </details>
 

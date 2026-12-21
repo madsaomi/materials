@@ -49,6 +49,11 @@ This is her bike. This bike is mine. Whose bike is this? Her стоит пере
 <details>
 <summary>Открыть прежнюю подборку</summary>
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Связывайте новые слова и идиомы в живые динамические сюжеты: [Каталог цепочек и пегов](../../../../../mnemonics/foundation/core-techniques/chains-pegs.md).
+> Размещайте тематические группы слов по комнатам: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 ## 4.1. Family Members — Vocabulary
 
 ### 4.1.1. Immediate Family

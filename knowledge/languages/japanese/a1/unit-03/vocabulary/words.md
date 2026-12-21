@@ -45,6 +45,11 @@
 <details>
 <summary>Открыть прежний материал этого раздела</summary>
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Разлагайте иероглифы на ключи и связывайте их в сюжеты: [Кандзи-истории](../../../../../mnemonics/practice/languages-integration/kanji-stories.md).
+> Для сложных слов применяйте метод звуковых ассоциаций и локаций: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 ## Направления
 
 | Японский | Чтение | Русский |

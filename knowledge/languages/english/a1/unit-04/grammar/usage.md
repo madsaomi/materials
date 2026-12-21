@@ -1,3 +1,13 @@
+---
+language: english
+unit: 4
+level: A1
+type: grammar-usage
+tags:
+  - language/english
+  - unit/04
+  - grammar/nuances
+---
 # Английский · Урок 04 — применение: Чья вещь: притяжательность и have
 
 ## Ситуация: вещи после встречи
@@ -65,16 +75,49 @@ Does Tom have a sister? Tom has a sister. В вопросе показатель
 
 
 
+## Дополнительные объяснения исходной версии
+
+# Unit 04 — Тонкости грамматики и типичные ошибки (English)
+
+> 📌 **Тема юнита:** Possessives ('s vs of), Have got, and Verbs of liking
+
+## 1. Прагматические нюансы и скрытые правила
+
+### Притяжательность: 's и of — выбор сочетания
+John's car — «машина Джона»; the roof of the house — «крыша дома». Для частей предмета часто выбирают of или сочетание существительных, но запрета 's для всех неодушевлённых нет: the company's name — «название компании». [Cambridge: притяжательность](https://dictionary.cambridge.org/us/grammar/british-grammar/possessive-s).
+
+### Have got и have: разговорная и нейтральная модели
+Have you got a pen? и Do you have a pen? — «У вас есть ручка?» Have got разговорнее; have употребляется и в британском, и в американском английском. Для обычного прошлого обладания используйте I had a dog — «У меня была собака». Это не запрет последовательности had got в других конструкциях и значениях get. [Cambridge: have got / have](https://dictionary.cambridge.org/grammar/british-grammar/have-got-).
+
+### Gerund after verbs of liking
+После enjoy + глагол нужна -ing-форма: I enjoy swimming. После like/love/hate/prefer возможны также to-инфинитивы. Не обобщайте ограничение enjoy на все эти глаголы. [Cambridge: hate/like/love/prefer](https://dictionary.cambridge.org/grammar/british-grammar/hate).
+
+---
+
+## 2. Ловушки перевода и типичные ошибки русскоязычных учащихся
+
+- Для обычного названия детали: **the leg of the table / a table leg** — «ножка стола». Это предпочтительные сочетания, а не доказательство запрета притяжательного 's у любого неодушевлённого существительного.
+
+- ❌ I enjoy to read books
+  ✅ I enjoy reading books — «Мне нравится читать книги». Когда следующий глагол называет действие, после enjoy нужна -ing-форма. Возможен и объект-существительное: **I enjoy this book** — «Мне нравится эта книга». [Cambridge: enjoy](https://dictionary.cambridge.org/dictionary/english/enjoy).
+
+---
+
+## 3. Навигация
+
+- [← Обзор юнита](../overview.md)
+- [Базовая грамматика](core.md)
+- [Словарь](../vocabulary/words.md)
+- [Упражнения](../practice/exercises.md)
+- [Тест](../test.md)
+
 ## Учебный маршрут
 
 [Обзор урока](../overview.md) · [Подробная грамматика](core.md) · [Практика](../practice/exercises.md) · [Проверка знаний](../test.md)
-
-
-<span id="1-common-usage-patterns" aria-hidden="true"></span>
-<span id="2-common-mistakes-tips" aria-hidden="true"></span>
-<span id="3-additional-examples" aria-hidden="true"></span>
 
 </details>
 
 <!-- Retained heading aliases for incoming links. -->
 <span id="перенос-в-свою-речь"></span>
+<span id="saxon-genitive-s-for-peopleanimals-vs-of-for-inanimate-things"></span>
+<span id="have-got-britishconversational-vs-have-americanformal"></span>

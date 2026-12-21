@@ -1,5 +1,10 @@
 # Unit 08: 선물 — Подарки
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Закрепляйте чтение букв через образные ассоциации: [Хангыль через образы](../../../../../mnemonics/practice/languages-integration/hangul-korean.md).
+> Для лексики используйте метод фонетических связок и маршрутов: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 | 한국어 (Hangul) | Revised Romanization | Перевод на русский | Пример предложения |
 |---|---|---|---|
 | 선물 | seonmul | подарок | 친구에게 선물을 줬어요. |

@@ -1,5 +1,10 @@
 # Unit 08 — Vocabulary (A1–A2 Level — Time & Schedule)
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Связывайте новые слова и идиомы в живые динамические сюжеты: [Каталог цепочек и пегов](../../../../../mnemonics/foundation/core-techniques/chains-pegs.md).
+> Размещайте тематические группы слов по комнатам: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 ## Блок 08. Время и расписание
 
 > В этом юните вы выучите слова о времени (часы, минуты), днях недели, месяцах,

@@ -1,3 +1,13 @@
+---
+language: english
+unit: 1
+level: A1
+type: overview
+tags:
+  - language/english
+  - unit/01
+  - overview
+---
 # Английский · Урок 01 — Знакомство: be и порядок слов
 
 Этот урок организован вокруг задачи: **знакомство: be и порядок слов**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -56,6 +66,14 @@ She is a teacher. Is she a teacher? Форма is согласуется с she,
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Универсальная лексика: мнемоника](../../../../mnemonics/practice/practical-domains/universal-vocabulary.md)
+- [← К списку курсов](../../reference/core/index.md)
+- [Следующий юнит →](../unit-02/overview.md)
+
+
+<span id="главная-тема-to-be-in-present-simple-question-order-and-agestate-traps" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

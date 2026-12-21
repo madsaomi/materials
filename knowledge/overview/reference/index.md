@@ -85,10 +85,10 @@
 
 | Язык | Юнитов | Основные темы | Файлов |
 |------|--------|---------------|--------|
-| [🐍 Python](programming/python/) | 3 | Синтаксис → структуры → ООП | index.md, details.md, projects/
-| [🔵 Go](programming/go/) | 3 | Основы → интерфейсы → горутины | index.md, details.md, projects/
-| [🟡 JavaScript](programming/javascript/) | 3 | Синтаксис → DOM/async → продвинутый | index.md, details.md, projects/
-| [🦀 Rust](programming/rust/) | 3 | Основы → структуры → параллелизм | index.md, details.md, projects/
+| [🐍 Python](../../programming/python/) | 3 | Синтаксис → структуры → ООП | index.md, details.md, projects/
+| [🔵 Go](../../programming/go/) | 3 | Основы → интерфейсы → горутины | index.md, details.md, projects/
+| [🟡 JavaScript](../../programming/javascript/) | 3 | Синтаксис → DOM/async → продвинутый | index.md, details.md, projects/
+| [🦀 Rust](../../programming/rust/) | 3 | Основы → структуры → параллелизм | index.md, details.md, projects/
 
 + [📋 Code Snippets](../../programming/snippets/reference/index.md) — готовые куски кода (database, web, devops).
 
@@ -98,8 +98,8 @@
 
 | Раздел | Юнитов | Темы |
 |--------|--------|------|
-| [🌅 Восточная](philosophy/eastern/) | 3 | Индуизм, буддизм, даосизм, конфуцианство, дзен |
-| [🏛 Западная](philosophy/western/) | 3 | Античная, средневековье, новая философия |
+| [🌅 Восточная](../../philosophy/eastern/) | 3 | Индуизм, буддизм, даосизм, конфуцианство, дзен |
+| [🏛 Западная](../../philosophy/western/) | 3 | Античная, средневековье, новая философия |
 
 ---
 
@@ -107,7 +107,7 @@
 
 | Раздел | Юнитов | Темы |
 |--------|--------|------|
-| [🧠 Психология](psychology/) | 3 | Основы, личность и эмоции, ментальное здоровье |
+| [🧠 Психология](../../psychology/) | 3 | Основы, личность и эмоции, ментальное здоровье |
 
 ---
 
@@ -115,7 +115,7 @@
 
 | Практика | Юнитов | Содержание |
 |----------|--------|-----------|
-| [🧘 Медитация](practices/meditation/) | 3 | Теория → техники → продвинутая практика (1010 строк в kana-drills аналоге) |
+| [🧘 Медитация](../../practices/meditation/) | 3 | Теория → техники → продвинутая практика (1010 строк в kana-drills аналоге) |
 
 ---
 

@@ -1,3 +1,13 @@
+---
+language: english
+unit: 7
+level: A2
+type: grammar-usage
+tags:
+  - language/english
+  - unit/07
+  - grammar/nuances
+---
 # Английский · Урок 07 — применение: Место и движение: in / into
 
 ## Ситуация: от остановки до выставочного зала
@@ -61,14 +71,45 @@ into: The cat jumped into the box. Для нахождения без движе
 
 
 
+## Дополнительные объяснения исходной версии
+
+# Unit 07 — Тонкости грамматики и типичные ошибки (English)
+
+> 📌 **Тема юнита:** Prepositions of Place (in, on, at) and Movement (into, through, across)
+
+## 1. Прагматические нюансы и скрытые правила
+
+### At vs In vs On (The Pyramid rule)
+'At' for specific points/events (at the bus stop, at a party, at work). 'On' for surfaces and streets (on the table, on Oxford Street, on a bus). 'In' for enclosed spaces, cities, and countries (in the room, in London, in a car).
+
+### Public transport (on) vs Private car (in)
+Для обычной поездки: on the bus/train/plane, in a car/taxi. Возможность встать — ненадёжное объяснение: это устойчивые языковые сочетания, а не правило устройства транспорта.
+
+### Arrive at vs Arrive in
+Arrive in a city/country ('arrive in New York'). Arrive at a specific building/station ('arrive at the airport'). NEVER 'arrive to'!
+
+---
+
+## 2. Ловушки перевода и типичные ошибки русскоязычных учащихся
+
+- ❌ I arrived to the airport
+  ✅ I arrived at the airport — 'Arrive' never takes the preposition 'to'.
+
+- Для обычной поездки: I am on the bus; при описании внутреннего пространства возможно in the bus. Прежний учебный вариант I am on the bus — Public transport takes 'on'.
+
+---
+
+## 3. Навигация
+
+- [← Обзор юнита](../overview.md)
+- [Базовая грамматика](core.md)
+- [Словарь](../vocabulary/words.md)
+- [Упражнения](../practice/exercises.md)
+- [Тест](../test.md)
+
 ## Учебный маршрут
 
 [Обзор урока](../overview.md) · [Подробная грамматика](core.md) · [Практика](../practice/exercises.md) · [Проверка знаний](../test.md)
-
-
-<span id="1-common-usage-patterns" aria-hidden="true"></span>
-<span id="2-common-mistakes-tips" aria-hidden="true"></span>
-<span id="3-additional-examples" aria-hidden="true"></span>
 
 </details>
 

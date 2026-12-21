@@ -55,6 +55,11 @@ language_session: 33
 <details>
 <summary>Открыть прежний словарь и прежние ответы</summary>
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Разлагайте иероглифы на базовые радикалы и создавайте визуальные сцены: [Ханцзы-истории](../../../../../mnemonics/practice/languages-integration/hanzi-chinese.md).
+> Для тонов и слов используйте ассоциативные якоря: [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md) · [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md).
+
+
 ## 购物 (Покупки)
 
 | 中文 | 拼音 | 翻译 |

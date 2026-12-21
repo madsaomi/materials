@@ -49,6 +49,11 @@ My name is Sam. Nora is from Leeds. We aren't at work now. / We are not at work 
 <details>
 <summary>Открыть прежнюю подборку</summary>
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Связывайте новые слова и идиомы в живые динамические сюжеты: [Каталог цепочек и пегов](../../../../../mnemonics/foundation/core-techniques/chains-pegs.md).
+> Размещайте тематические группы слов по комнатам: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 ## Essential Vocabulary — Unit 01 (A1 — Beginner)
 
 | № | Word | Part of Speech | Russian Translation | Example Sentence |

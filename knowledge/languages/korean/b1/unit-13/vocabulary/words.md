@@ -1,5 +1,10 @@
 # Unit 13: 가정 — Гипотетические ситуации
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Закрепляйте чтение букв через образные ассоциации: [Хангыль через образы](../../../../../mnemonics/practice/languages-integration/hangul-korean.md).
+> Для лексики используйте метод фонетических связок и маршрутов: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 | 한국어 (Hangul) | Revised Romanization | Перевод на русский | Пример предложения |
 |---|---|---|---|
 | 만약 | man-yaк | если бы, предположим | 만약 시간이 있다면 여행할 거예요. |

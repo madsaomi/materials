@@ -47,6 +47,11 @@
 <details>
 <summary>Открыть исходный расширенный материал</summary>
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Закрепляйте чтение букв через образные ассоциации: [Хангыль через образы](../../../../../mnemonics/practice/languages-integration/hangul-korean.md).
+> Для лексики используйте метод фонетических связок и маршрутов: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 ## 하루 (День)
 
 | 한국어 | 읽기 | 번역 |

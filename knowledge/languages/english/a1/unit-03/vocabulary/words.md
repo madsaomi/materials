@@ -49,6 +49,11 @@ The red bag is cheaper than the blue bag. It costs ten pounds. I like this bag b
 <details>
 <summary>Открыть прежнюю подборку</summary>
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Связывайте новые слова и идиомы в живые динамические сюжеты: [Каталог цепочек и пегов](../../../../../mnemonics/foundation/core-techniques/chains-pegs.md).
+> Размещайте тематические группы слов по комнатам: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 | № | Word | Part of Speech | Russian Translation | Example |
 |----|------|----------------|---------------------|---------|
 | 141 | lunch | noun | обед | I eat lunch at 12. |

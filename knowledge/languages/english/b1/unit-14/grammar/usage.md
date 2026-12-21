@@ -1,3 +1,13 @@
+---
+language: english
+unit: 14
+level: B1
+type: grammar-usage
+tags:
+  - language/english
+  - unit/14
+  - grammar/nuances
+---
 # Английский · Урок 14 — применение: Прежние привычки: used to / would
 
 ## Ситуация: рассказ о старом здании
@@ -61,14 +71,45 @@ used to. Знание людей здесь — состояние; would для
 
 
 
+## Дополнительные объяснения исходной версии
+
+# Unit 14 — Тонкости грамматики и типичные ошибки (English)
+
+> 📌 **Тема юнита:** Past habits: Used to vs Would vs Past Simple
+
+## 1. Прагматические нюансы и скрытые правила
+
+### Used to + infinitive: past states AND past habits
+'I used to live in London' (state). 'I used to smoke' (habit). Indicates that the situation is NO LONGER true today.
+
+### Would для повторявшихся действий в прошлом
+'When I was a boy, my grandfather would tell me stories' (repeated action). But ❌ 'I would live in London' (incorrect, because living is a state!).
+
+### Be used to vs Used to
+'I used to wake up early' = раньше я просыпался рано (прошлая привычка). 'I am used to waking up early' = я привык просыпаться рано (текущее привычное состояние).
+
+---
+
+## 2. Ловушки перевода и типичные ошибки русскоязычных учащихся
+
+- Завершённый период: I lived here for 5 years — Если нужно сообщить завершённый пятилетний период, нейтрально I lived here for five years. Сама длительность не является универсальным запретом used to в любом контексте; выбор зависит от смысла прежнего состояния/привычки.
+
+- ❌ I would have long hair when I was young
+  ✅ I used to have long hair — Would в значении прошлой привычки обычно не описывает прежние постоянные состояния. Для «раньше у меня были длинные волосы» естественно used to have. Другие значения would рассматриваются отдельно.
+
+---
+
+## 3. Навигация
+
+- [← Обзор юнита](../overview.md)
+- [Базовая грамматика](core.md)
+- [Словарь](../vocabulary/words.md)
+- [Упражнения](../practice/exercises.md)
+- [Тест](../test.md)
+
 ## Учебный маршрут
 
 [Обзор урока](../overview.md) · [Подробная грамматика](core.md) · [Практика](../practice/exercises.md) · [Проверка знаний](../test.md)
-
-
-<span id="1-common-usage-patterns" aria-hidden="true"></span>
-<span id="2-common-mistakes-tips" aria-hidden="true"></span>
-<span id="3-additional-examples" aria-hidden="true"></span>
 
 ## Проверка правила по внешнему источнику
 
@@ -78,3 +119,4 @@ used to. Знание людей здесь — состояние; would для
 
 <!-- Retained heading aliases for incoming links. -->
 <span id="перенос-в-свою-речь"></span>
+<span id="would-infinitive-only-repeated-past-actions-not-states"></span>

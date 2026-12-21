@@ -429,7 +429,6 @@ language_revision: '2026-10-18'
 
 *Unit 02 Practice — A1-A2 Level. Exercises on to be, questions, pronouns, articles, greetings. Август 2026.*
 
-
 </details>
 
 

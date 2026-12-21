@@ -1,3 +1,13 @@
+---
+language: english
+unit: 11
+level: B1
+type: grammar-usage
+tags:
+  - language/english
+  - unit/11
+  - grammar/nuances
+---
 # Английский · Урок 11 — применение: Фон рассказа и событие
 
 ## Ситуация: что произошло с билетом
@@ -61,14 +71,46 @@ While I was cooking dinner, the lights went out. Длительное приго
 
 
 
+## Дополнительные объяснения исходной версии
+
+# Unit 11 — Тонкости грамматики и типичные ошибки (English)
+
+> 📌 **Тема юнита:** Past Simple vs Past Continuous in narratives (Foreground vs Background)
+
+## 1. Прагматические нюансы и скрытые правила
+
+### Background action vs Interrupting event
+Past Continuous sets the scenery/background ('I was walking down the street...'), and Past Simple introduces the sudden event ('...when suddenly an explosion occurred').
+
+### While vs When
+While I was cooking и when the phone rang — частые модели процесса и события. Но when/while не являются обязательными переключателями времени; сначала определите временную картину.
+
+### Parallel actions in the past
+Two simultaneous ongoing past actions: 'While mother was reading, father was washing the dishes' (both in Past Continuous).
+
+---
+
+## 2. Ловушки перевода и типичные ошибки русскоязычных учащихся
+
+- ❌ While I walked, I was finding a coin
+  ✅ While I was walking, I found a coin — В этой картине поиск/ходьба уже идёт, а находка представлена событием. Дело не в измеренной длине действия: Past Simple также может обозначать долгое завершённое действие.
+
+- ❌ I was knowing the answer
+  ✅ I knew the answer — Know в обычном значении знания здесь описывает состояние, поэтому нейтрально I knew. Не выбирайте время только по внешнему глагольному слову или союзу.
+
+---
+
+## 3. Навигация
+
+- [← Обзор юнита](../overview.md)
+- [Базовая грамматика](core.md)
+- [Словарь](../vocabulary/words.md)
+- [Упражнения](../practice/exercises.md)
+- [Тест](../test.md)
+
 ## Учебный маршрут
 
 [Обзор урока](../overview.md) · [Подробная грамматика](core.md) · [Практика](../practice/exercises.md) · [Проверка знаний](../test.md)
-
-
-<span id="1-common-usage-patterns" aria-hidden="true"></span>
-<span id="2-common-mistakes-tips" aria-hidden="true"></span>
-<span id="3-additional-examples" aria-hidden="true"></span>
 
 </details>
 

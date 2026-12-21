@@ -1,3 +1,13 @@
+---
+language: english
+unit: 2
+level: A1
+type: overview
+tags:
+  - language/english
+  - unit/02
+  - overview
+---
 # Английский · Урок 02 — Действие и состояние: I think / I am thinking
 
 Этот урок организован вокруг задачи: **действие и состояние: i think / i am thinking**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -36,7 +46,7 @@ Present Simple подходит для привычек и состояний; P
 - [2.1. Verbs — General Information](grammar/core.md#21-verbs-general-information)
 - [Глаголы — формы и употребление](grammar/core.md#глаголы-формы-и-употребление)
 - [Базовые глаголы повседневного использования](grammar/core.md#базовые-глаголы-повседневного-использования)
-- [2.2. Phrasal Verbs (основные)](grammar/core.md#22-phrasal-verbs-основные)
+- [2.2. Phrasal Verbs (основные)](grammar/core.md#22-phrasal-verbs-и-другие-повседневные-сочетания)
 - [2.3. Личные местоимения (Personal Pronouns)](grammar/core.md#23-личные-местоимения-personal-pronouns)
 
 ## Самопроверка перед практикой
@@ -56,6 +66,14 @@ I know the answer. Здесь know обозначает состояние зн�
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Каталог цепочек и пегов](../../../../mnemonics/foundation/core-techniques/chains-pegs.md)
+- [← Предыдущий юнит](../unit-01/overview.md)
+- [Следующий юнит →](../unit-03/overview.md)
+
+
+<span id="главная-тема-stative-vs-dynamic-verbs-and-phrasal-verb-mechanics" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

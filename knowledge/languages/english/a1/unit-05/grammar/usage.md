@@ -1,3 +1,13 @@
+---
+language: english
+unit: 5
+level: A1
+type: grammar-usage
+tags:
+  - language/english
+  - unit/05
+  - grammar/nuances
+---
 # Английский · Урок 05 — применение: Количество: предметы и вещество
 
 ## Ситуация: список покупок для супа
@@ -65,14 +75,46 @@ I need some information. / I need a piece of information. Артикль an пе
 
 
 
+## Дополнительные объяснения исходной версии
+
+# Unit 05 — Тонкости грамматики и типичные ошибки (English)
+
+> 📌 **Тема юнита:** Countable vs Uncountable nouns, and Food/Article nuances
+
+## 1. Прагматические нюансы и скрытые правила
+
+### Tricky uncountables for Russian speakers
+В обычных значениях advice, information, news, furniture, luggage, bread, progress и money употребляются как неисчисляемые; специальные значения проверяйте отдельно: 'He gave me some good advice' (NOT an advice, NOT advices). 'The news is good' (singular verb!).
+
+### Many / Few (countable) vs Much / Little (uncountable)
+**Many friends / few cars** — множественные исчисляемые; **much time / little water** — неисчисляемые. **A few** выделяет имеющееся количество, **few** — его скудность. Это не метка «хорошо/плохо»: **a few mistakes** — «несколько ошибок» — не делает ошибки желательными. Для части известной группы нужно of: **a few of my friends**. [Cambridge: (a) few / (a) little](https://dictionary.cambridge.org/uk/grammar/british-grammar/few-a-few-little-a-little).
+
+### Articles with meals
+No article for regular meals: 'Have breakfast', 'at lunch'. В описании отдельного приёма пищи возможен a/an: We had a delicious breakfast. Само наличие любого определения не даёт универсального правила выбора артикля; конкретный завтрак может иметь the.
+
+---
+
+## 2. Ловушки перевода и типичные ошибки русскоязычных учащихся
+
+- ❌ He gave me an advice
+  ✅ He gave me some advice / a piece of advice — 'Advice' is uncountable in English.
+
+- ❌ The news are interesting
+  ✅ The news is interesting — 'News' always takes a singular verb.
+
+---
+
+## 3. Навигация
+
+- [← Обзор юнита](../overview.md)
+- [Базовая грамматика](core.md)
+- [Словарь](../vocabulary/words.md)
+- [Упражнения](../practice/exercises.md)
+- [Тест](../test.md)
+
 ## Учебный маршрут
 
 [Обзор урока](../overview.md) · [Подробная грамматика](core.md) · [Практика](../practice/exercises.md) · [Проверка знаний](../test.md)
-
-
-<span id="1-common-usage-patterns" aria-hidden="true"></span>
-<span id="2-common-mistakes-tips" aria-hidden="true"></span>
-<span id="3-additional-examples" aria-hidden="true"></span>
 
 </details>
 

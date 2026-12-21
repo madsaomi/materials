@@ -1,3 +1,13 @@
+---
+language: english
+unit: 12
+level: B1
+type: overview
+tags:
+  - language/english
+  - unit/12
+  - overview
+---
 # Английский · Урок 12 — Определительные предложения: who / which / that
 
 Этот урок организован вокруг задачи: **определительные предложения: who / which / that**. Сначала разберите короткую модель, затем примените её в речи и проверьте себя. Подробная грамматика содержит и дополнительные темы: не обязательно проходить весь справочный объём за один подход.
@@ -56,6 +66,14 @@
 
 На следующем занятии воспроизведите правило без перечитывания. Если ошиблись, вернитесь к разобранному примеру и сделайте новый вариант той же задачи.
 
+## Дополнительные маршруты
 
-<span id="learning-objectives" aria-hidden="true"></span>
-<span id="navigation" aria-hidden="true"></span>
+- [Универсальная лексика: мнемоника для любого языка](../../../../mnemonics/practice/practical-domains/universal-vocabulary.md)
+- [← Предыдущий юнит](../unit-11/overview.md)
+- [Следующий юнит →](../unit-13/overview.md)
+
+
+<span id="главная-тема-relative-clauses-who-vs-which-vs-that-and-pronoun-omission" aria-hidden="true"></span>
+<span id="цели-обучения" aria-hidden="true"></span>
+<span id="мнемоническая-опора-юнита" aria-hidden="true"></span>
+<span id="содержание-и-навигация-по-юниту" aria-hidden="true"></span>

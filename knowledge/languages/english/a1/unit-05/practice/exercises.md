@@ -236,7 +236,6 @@ a cup, a glass, a bowl, a slice, a can, a carton, a jar, a bottle, a piece, a lo
 
 *Unit 05 Practice — A2-B1 Level. 20 exercises with answers. Август 2026.*
 
-
 ## Проверка самостоятельной работы
 
 Решите задания выше до открытия ключа. Здесь сохранены ответы и пояснения исходного материала; допустимость иных вариантов зависит от контекста.

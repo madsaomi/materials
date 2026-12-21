@@ -1,5 +1,10 @@
 # Unit 06: 전화 — Телефон и назначения
 
+> [!tip] 🧠 Мнемотехника для запоминания слов
+> Закрепляйте чтение букв через образные ассоциации: [Хангыль через образы](../../../../../mnemonics/practice/languages-integration/hangul-korean.md).
+> Для лексики используйте метод фонетических связок и маршрутов: [Дворцы памяти](../../../../../mnemonics/foundation/core-techniques/palaces.md) · [Универсальная лексика](../../../../../mnemonics/practice/practical-domains/universal-vocabulary.md).
+
+
 | 한국어 (Hangul) | Revised Romanization | Перевод на русский | Пример предложения |
 |---|---|---|---|
 | 전화하다 | jeonhwa-hada | звонить по телефону | 나는 매일 친구에게 전화한다. |
